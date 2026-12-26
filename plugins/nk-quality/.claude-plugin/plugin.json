@@ -1,0 +1,11 @@
+{
+  "name": "nk-quality",
+  "description": "4 skill nâng chất lượng, chắt lọc từ addyosmani/agent-skills.",
+  "author": {
+    "name": "Nguyễn Khang",
+    "url": "https://github.com/nguyenkhang-1902"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/nguyenkhang-1902/claude-skills-public",
+  "repository": "https://github.com/nguyenkhang-1902/claude-skills-public"
+}

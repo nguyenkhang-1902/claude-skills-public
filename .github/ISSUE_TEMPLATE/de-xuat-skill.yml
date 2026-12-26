@@ -1,0 +1,44 @@
+name: "💡 Đề xuất skill"
+description: Giới thiệu một skill hoặc plugin hay
+title: "[Skill] "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link tới skill
+      placeholder: https://github.com/...
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Tác giả
+      description: Tên hoặc tài khoản GitHub. Nếu là bạn thì ghi tên bạn.
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License
+      placeholder: MIT, Apache-2.0, hoặc "không rõ"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Skill này giúp được gì?
+      description: Kể một tình huống cụ thể bạn đã dùng hoặc muốn dùng.
+    validations:
+      required: true
+  - type: textarea
+    id: overlap
+    attributes:
+      label: Có trùng với skill nào trong repo không?
+      description: Nếu có, nó hơn ở điểm nào?
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Xác nhận
+      options:
+        - label: Nội dung không chứa mật khẩu, khóa API hay thông tin nội bộ
+          required: true

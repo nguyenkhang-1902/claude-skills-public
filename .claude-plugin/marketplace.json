@@ -1,0 +1,122 @@
+{
+  "name": "nguyenkhang",
+  "owner": {
+    "name": "Nguyễn Khang",
+    "url": "https://github.com/nguyenkhang-1902"
+  },
+  "description": "Bộ tổng hợp skill cho Claude Code, kèm một số skill cá nhân của Nguyễn Khang",
+  "plugins": [
+    {
+      "name": "nk-skills",
+      "source": "./plugins/nk-skills",
+      "author": {
+        "name": "Nguyễn Khang",
+        "url": "https://github.com/nguyenkhang-1902"
+      },
+      "license": "MIT",
+      "category": "workflow",
+      "description": "Quy trình làm việc từ ý tưởng tới phát hành, kèm bản đồ chọn skill. Bắt đầu từ đây."
+    },
+    {
+      "name": "nk-quality",
+      "source": "./plugins/nk-quality",
+      "author": {
+        "name": "Nguyễn Khang",
+        "url": "https://github.com/nguyenkhang-1902"
+      },
+      "license": "MIT",
+      "category": "quality",
+      "description": "4 skill nâng chất lượng, chắt lọc từ addyosmani/agent-skills."
+    },
+    {
+      "name": "superpowers",
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers",
+        "sha": "522986dabe61efd8bee711a6ffe30df679cf6195"
+      },
+      "author": {
+        "name": "Jesse Vincent"
+      },
+      "homepage": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "category": "third-party",
+      "description": "TDD, debug có hệ thống, viết và chạy plan. Được cài kèm nk-skills"
+    },
+    {
+      "name": "mattpocock-skills",
+      "source": {
+        "source": "github",
+        "repo": "mattpocock/skills",
+        "sha": "688f28b1fffc493a91d0d92f4a41ec1a8a853194"
+      },
+      "author": {
+        "name": "Matt Pocock"
+      },
+      "homepage": "https://github.com/mattpocock/skills",
+      "license": "MIT",
+      "category": "third-party",
+      "description": "Grilling, spec, ticket, domain modeling, prototype"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": {
+        "source": "github",
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "sha": "990fab94e83bd0d1d1e7815bbfd1a0599dca398b"
+      },
+      "author": {
+        "name": "nextlevelbuilder"
+      },
+      "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "license": "MIT",
+      "category": "third-party",
+      "description": "Kho tra cứu thiết kế UI/UX"
+    },
+    {
+      "name": "planning-with-files",
+      "source": {
+        "source": "github",
+        "repo": "OthmanAdi/planning-with-files",
+        "sha": "82adfce16fc17cafae3b4c1d6999208fe8645a7c"
+      },
+      "author": {
+        "name": "OthmanAdi"
+      },
+      "homepage": "https://github.com/OthmanAdi/planning-with-files",
+      "license": "MIT",
+      "category": "third-party",
+      "description": "Giữ kế hoạch trong file để không mất khi hết context"
+    },
+    {
+      "name": "caveman",
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman",
+        "sha": "95227c7c981aa64e97c2398cb3d704e2612fe4b7"
+      },
+      "author": {
+        "name": "Julius Brussee"
+      },
+      "homepage": "https://github.com/JuliusBrussee/caveman",
+      "license": "Apache-2.0",
+      "category": "third-party",
+      "description": "Chế độ trả lời cực ngắn"
+    },
+    {
+      "name": "pict-test-designer",
+      "source": {
+        "source": "github",
+        "repo": "omkamal/pypict-claude-skill",
+        "sha": "fbda212bca79dfa7611be12527b102c89cc8faeb"
+      },
+      "author": {
+        "name": "omkamal"
+      },
+      "homepage": "https://github.com/omkamal/pypict-claude-skill",
+      "license": "MIT",
+      "category": "third-party",
+      "description": "Thiết kế test case theo cặp (pairwise)"
+    }
+  ]
+}

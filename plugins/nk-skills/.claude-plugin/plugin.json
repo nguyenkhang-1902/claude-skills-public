@@ -1,0 +1,14 @@
+{
+  "name": "nk-skills",
+  "description": "Quy trình làm việc từ ý tưởng tới phát hành, kèm bản đồ chọn skill. Bắt đầu từ đây.",
+  "author": {
+    "name": "Nguyễn Khang",
+    "url": "https://github.com/nguyenkhang-1902"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/nguyenkhang-1902/claude-skills-public",
+  "repository": "https://github.com/nguyenkhang-1902/claude-skills-public",
+  "dependencies": [
+    "superpowers"
+  ]
+}

@@ -1,0 +1,20 @@
+name: "💬 Góp ý hoặc báo lỗi"
+description: Skill chạy sai, gọi nhầm lúc, hoặc bạn có ý tưởng cải tiến
+title: "[Góp ý] "
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill hoặc phần liên quan
+      placeholder: nk-think, README, cách cài...
+  - type: textarea
+    id: what
+    attributes:
+      label: Chuyện gì đã xảy ra, hoặc bạn muốn cải tiến gì?
+      description: Nếu Claude gọi nhầm skill, hãy dán câu bạn đã gõ. Nhớ xóa thông tin riêng tư.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Bạn mong đợi điều gì?
