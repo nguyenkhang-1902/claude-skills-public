@@ -121,7 +121,7 @@ Cài theo hướng dẫn của từng tác giả:
 |---|---|---|---|
 | [archify](https://github.com/tt-a1i/archify) | Vẽ sơ đồ kiến trúc dạng HTML | **tt-a1i** | ✅ |
 | [playwright-cli](https://github.com/microsoft/playwright-cli) | Điều khiển trình duyệt bằng lệnh | **Microsoft** | ✅ |
-| [rattle](https://github.com/anthropics/rattle) | Ngôn ngữ chứng minh chương trình đúng | **Anthropic** | ⏸️ |
+| [rattle](https://github.com/anthropics/rattle) | Ngôn ngữ giống Rust, bắt buộc chứng minh code đúng với hợp đồng đã ghi. **Đã có `nk-property-test` tương tự** cho Python, TypeScript, Java | **Anthropic** | [⏸️](DANH-GIA.md#rattle-và-antt) |
 | [good-readme](https://github.com/adewale/good-readme) | Viết và soát README | **adewale** | ✅ |
 | [git-guardrails-claude-code](https://github.com/mattpocock/skills/tree/main/skills/misc/git-guardrails-claude-code) | Chặn lệnh git nguy hiểm bằng hook | **Matt Pocock** | ✅ |
 | [file-organizer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer) | Dọn dẹp, sắp xếp file | **ComposioHQ** | 🟡 |

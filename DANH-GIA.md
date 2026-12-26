@@ -22,7 +22,22 @@ Cài plugin là cài **toàn bộ** skill bên trong. Cột đánh giá ở từ
 | [ui-ux-pro-max](#ui-ux-pro-max) | nextlevelbuilder | 🟡 | Người làm giao diện, thương hiệu | 7 skill tự bật. Cần Python để tra cứu |
 | [planning-with-files](#planning-with-files) | OthmanAdi | 🟡 | Việc dài qua nhiều phiên | Hook chạy ở hầu hết thao tác |
 | [pict-test-designer](#pict-test-designer) | omkamal | 🟡 | Người test chức năng có nhiều tùy chọn | Cần cài thư viện `pypict` |
+| [rattle và antt](#rattle-và-antt) | Anthropic | ⏸️ | Người nghiên cứu chứng minh chương trình | Đã có `nk-property-test` tương tự. Phải viết bằng ngôn ngữ riêng, chỉ chạy trên Linux |
 | [caveman](#caveman) | Julius Brussee | ⏸️ | Người thích câu trả lời thật ngắn | **Tự bật chế độ nói ngắn sau khi cài** |
+
+### Đã có skill tương tự trong repo này
+
+Nếu đã cài `nk-skills`, bạn có sẵn các skill bên trái. Chỉ tải thêm bên phải khi cần đúng phần khác biệt.
+
+| Đã có | Skill tương tự của tác giả khác | Khi nào vẫn nên tải thêm |
+|---|---|---|
+| `nk-think` | `brainstorming`, `grilling`, `grill-me`, `grill-with-docs` | Muốn dùng bản gốc tiếng Anh, hoặc muốn luôn ghi lại thuật ngữ và quyết định (`grill-with-docs`) |
+| `nk-fix` | `diagnosing-bugs` | Bug khó tái hiện hoặc lỗi hiệu năng |
+| `nk-property-test` | [`rattle`](#rattle-và-antt) | Cần **chứng minh** chương trình đúng, không chỉ kiểm bằng nhiều mẫu |
+| `nk-handoff` | `handoff`, `planning-with-files` | Muốn tiến độ được ghi liên tục, không chỉ lúc bàn giao (`planning-with-files`) |
+| `nk-project-conventions` | `to-spec`, `to-tickets`, `writing-plans` | Muốn đẩy spec và ticket thẳng lên GitHub Issues (`to-spec`, `to-tickets`) |
+| `write-less` | `lean-build` | Không cần |
+| `using-this-collection` | `ask-matt` | Đang dùng nhiều skill của Matt Pocock |
 
 ---
 
@@ -74,7 +89,7 @@ Nhiều skill ngắn và rõ việc. Hơn một nửa phải gõ tay mới chạ
 
 | Skill | Dùng để | Đánh giá |
 |---|---|---|
-| `diagnosing-bugs` | Dựng cách tái hiện bug thật nhanh rồi mới tìm nguyên nhân | ✅ Rất tốt cho bug khó. Trùng việc với `nk-fix`, chọn một |
+| `diagnosing-bugs` | Dựng cách tái hiện bug thật nhanh rồi mới tìm nguyên nhân | ✅ Rất tốt cho bug khó. Đã có `nk-fix` tương tự, chọn một |
 | `tdd` | Thế nào là test tốt, đặt test ở đâu | ✅ Mềm hơn bản của superpowers |
 | `code-review` | Soát theo hai trục: đúng chuẩn và đúng spec | 🟡 Hay khi dự án có spec |
 | `implement` | Làm theo spec hoặc ticket | 🟡 Cần có spec. Tự commit khi xong |
@@ -91,7 +106,7 @@ Nhiều skill ngắn và rõ việc. Hơn một nửa phải gõ tay mới chạ
 | `triage` | Phân loại issue và PR | 🟡 Dành cho người giữ repo |
 | `setup-matt-pocock-skills` | Cấu hình nơi lưu issue và tài liệu | 🟡 Bắt buộc nếu dùng nhóm này |
 | `retro` | Rút kinh nghiệm sau một phiên làm việc | 🟡 Đáng thử cuối dự án |
-| `handoff` | Ghi bàn giao cho phiên khác | 🟡 Trùng việc với `nk-handoff`, chọn một |
+| `handoff` | Ghi bàn giao cho phiên khác | 🟡 Đã có `nk-handoff` tương tự, chọn một |
 
 **Khác**
 
@@ -164,6 +179,37 @@ Skill cần thư viện `pypict`. Hướng dẫn của nó dùng cờ `--break-s
 
 ---
 
+## rattle và antt
+
+**Tác giả:** [Anthropic](https://github.com/anthropics/rattle) · Apache-2.0 · 2 skill · ⏸️ **Chưa cần với đa số**
+
+Rattle là một **ngôn ngữ lập trình mới**, cú pháp giống Rust. Điểm đặc biệt: mỗi hàm đi kèm một "hợp đồng" ghi rõ cần gì ở đầu vào (`requires`) và cam kết gì ở đầu ra (`ensures`). Trình biên dịch bắt bạn **chứng minh bằng toán học** rằng code luôn giữ đúng hợp đồng. Hai skill này dạy Claude viết ngôn ngữ đó.
+
+| Skill | Dùng để | Đánh giá |
+|---|---|---|
+| `rattle` | Viết chương trình `.rt`, viết hợp đồng, xử lý những chỗ chưa chứng minh được | ⏸️ Chỉ có ích khi bạn viết bằng ngôn ngữ Rattle |
+| `antt` | Viết và sửa phần chứng minh toán học mà Rattle dùng | ⏸️ Đi kèm `rattle`, ít khi cần riêng |
+
+> [!TIP]
+> **Đã có skill tương tự: `nk-property-test`.** Skill này lấy cùng ý tưởng hợp đồng `requires`/`ensures` của Rattle, nhưng dùng được ngay cho Python, TypeScript và Java. Dùng `nk-property-test` rồi thì đa số dự án không cần tải Rattle.
+
+Hai cách này **không mạnh ngang nhau**:
+
+| | `nk-property-test` | `rattle` |
+|---|---|---|
+| **Cách kiểm** | Tự sinh rất nhiều đầu vào rồi chạy thử | Chứng minh bằng toán học |
+| **Kết quả nói lên điều gì** | Chưa tìm thấy lỗi trong các mẫu đã thử | Đúng với mọi đầu vào, trong phạm vi hợp đồng và các giả định đã nêu |
+| **Ngôn ngữ** | Python, TypeScript/JavaScript, Java | Chỉ Rattle, phải viết lại code |
+| **Máy cần có** | Máy chạy được dự án của bạn | Linux x86-64 có AVX2, RAM 16 GB, khoảng 10 GB ổ đĩa, Bazel |
+| **Hợp với** | Dự án hằng ngày | Nghiên cứu, học về chứng minh chương trình |
+
+**Lưu ý trước khi tải**
+- Tác giả ghi rõ đây là bản nghiên cứu, **không bảo trì**, chưa được kiểm tra bảo mật và **không nên dùng cho sản phẩm thật**.
+- Rattle không cài được bằng `/plugin install` từ repo này. Hãy làm theo [hướng dẫn của Anthropic](https://github.com/anthropics/rattle#getting-started). Chỉ chép hai skill thì chưa chạy được gì, vì còn cần bộ công cụ Rattle.
+- Trên Windows, tải cả repo có thể lỗi vì trong đó có file tên `con.rs`, tên mà Windows không cho phép.
+
+---
+
 ## Skill chỉ giới thiệu bằng link
 
 | Skill | Tác giả | Dùng để | Nên tải? |
@@ -174,7 +220,6 @@ Skill cần thư viện `pypict`. Hướng dẫn của nó dùng cờ `--break-s
 | [git-guardrails-claude-code](https://github.com/mattpocock/skills/tree/main/skills/misc/git-guardrails-claude-code) | Matt Pocock | Dựng hook chặn lệnh git nguy hiểm | ✅ Rào chắn thật, không chỉ là lời dặn. Mặc định chặn cả `git push` thường |
 | [prompt-engineering](https://github.com/NeoLabHQ/context-engineering-kit) | NeoLabHQ | Kỹ thuật viết prompt cho người và cho agent | 🟡 Khi bạn hay viết prompt. License GPL-3.0 |
 | [file-organizer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer) | ComposioHQ | Dọn thư mục, tìm file trùng | 🟡 Thỉnh thoảng mới cần. Hãy xem kỹ danh sách trước khi cho xóa |
-| [rattle và antt](https://github.com/anthropics/rattle) | Anthropic | Viết chương trình kèm chứng minh là đúng | ⏸️ Bản nghiên cứu, tác giả ghi rõ là không bảo trì. Đọc để học, đừng đưa vào sản phẩm |
 
 ## Skill chắt lọc từ Addy Osmani
 
