@@ -71,7 +71,7 @@
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "license": "MIT",
       "category": "third-party",
-      "description": "Kho tra cứu thiết kế UI/UX"
+      "description": "Tra cứu thiết kế UI/UX, kèm skill banner, slide, thương hiệu"
     },
     {
       "name": "planning-with-files",
@@ -101,7 +101,7 @@
       "homepage": "https://github.com/JuliusBrussee/caveman",
       "license": "Apache-2.0",
       "category": "third-party",
-      "description": "Chế độ trả lời cực ngắn"
+      "description": "Chế độ trả lời cực ngắn, tự bật sau khi cài"
     },
     {
       "name": "pict-test-designer",

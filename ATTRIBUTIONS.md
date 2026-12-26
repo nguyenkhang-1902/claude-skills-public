@@ -34,14 +34,14 @@ Nếu bạn là tác giả và muốn sửa hoặc gỡ phần ghi công, hãy [
 
 Không có file nào của các plugin này nằm trong repo.
 
-| Plugin | Dùng để | Tác giả | License |
-|---|---|---|---|
-| [`superpowers`](https://github.com/obra/superpowers) | TDD, debug có hệ thống, viết và chạy plan. Được cài kèm `nk-skills` | **Jesse Vincent** | MIT |
-| [`mattpocock-skills`](https://github.com/mattpocock/skills) | Grilling, spec, ticket, domain modeling, prototype | **Matt Pocock** | MIT |
-| [`ui-ux-pro-max`](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Kho tra cứu thiết kế UI/UX | **nextlevelbuilder** | MIT |
-| [`planning-with-files`](https://github.com/OthmanAdi/planning-with-files) | Giữ kế hoạch trong file để không mất khi hết context | **OthmanAdi** | MIT |
-| [`caveman`](https://github.com/JuliusBrussee/caveman) | Chế độ trả lời cực ngắn | **Julius Brussee** | Apache-2.0 |
-| [`pict-test-designer`](https://github.com/omkamal/pypict-claude-skill) | Thiết kế test case theo cặp (pairwise) | **omkamal** | MIT |
+| Plugin | Dùng để | Tác giả | License | Nên tải? |
+|---|---|---|---|---|
+| [`superpowers`](https://github.com/obra/superpowers) | TDD, debug có hệ thống, viết và chạy plan. Được cài kèm `nk-skills` | **Jesse Vincent** | MIT | [✅ Nên tải](DANH-GIA.md#superpowers) |
+| [`mattpocock-skills`](https://github.com/mattpocock/skills) | Grilling, spec, ticket, domain modeling, prototype | **Matt Pocock** | MIT | [✅ Nên tải](DANH-GIA.md#mattpocock-skills) |
+| [`ui-ux-pro-max`](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Tra cứu thiết kế UI/UX, kèm skill banner, slide, thương hiệu | **nextlevelbuilder** | MIT | [🟡 Tùy nhu cầu](DANH-GIA.md#ui-ux-pro-max) |
+| [`planning-with-files`](https://github.com/OthmanAdi/planning-with-files) | Giữ kế hoạch trong file để không mất khi hết context | **OthmanAdi** | MIT | [🟡 Tùy nhu cầu](DANH-GIA.md#planning-with-files) |
+| [`caveman`](https://github.com/JuliusBrussee/caveman) | Chế độ trả lời cực ngắn, tự bật sau khi cài | **Julius Brussee** | Apache-2.0 | [⏸️ Chưa cần](DANH-GIA.md#caveman) |
+| [`pict-test-designer`](https://github.com/omkamal/pypict-claude-skill) | Thiết kế test case theo cặp (pairwise) | **omkamal** | MIT | [🟡 Tùy nhu cầu](DANH-GIA.md#pict-test-designer) |
 
 ## License của các nguồn được chắt lọc
 

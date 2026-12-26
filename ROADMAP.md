@@ -8,6 +8,7 @@ Mục 💡 là ý tưởng, chưa phải cam kết.
 - Plugin của tác giả khác được trỏ tới repo gốc và ghim phiên bản.
 - `using-this-collection`: bản đồ chọn skill và luật tránh chạy chồng.
 - Mẫu góp ý, mẫu đề xuất skill.
+- [Đánh giá từng skill](DANH-GIA.md) của tác giả khác.
 
 ## 💡 Đang cân nhắc
 

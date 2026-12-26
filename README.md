@@ -93,36 +93,39 @@ flowchart LR
 
 ### Plugin của tác giả khác
 
+> 🔎 **Có nên tải không?** Xem [đánh giá từng skill](DANH-GIA.md): dùng để làm gì, hợp với ai, lưu ý gì trước khi cài.
+
 Repo này không chép lại code của họ. Mỗi mục trỏ thẳng tới repo gốc, ghim ở một commit cố định. Cần cái nào thì cài cái đó:
 
 ```text
 /plugin install <tên-plugin>@nguyenkhang
 ```
 
-| Plugin | Dùng để | Tác giả | License |
-|---|---|---|---|
-| [`superpowers`](https://github.com/obra/superpowers) | TDD, debug có hệ thống, viết và chạy plan. Được cài kèm `nk-skills` | **Jesse Vincent** | MIT |
-| [`mattpocock-skills`](https://github.com/mattpocock/skills) | Grilling, spec, ticket, domain modeling, prototype | **Matt Pocock** | MIT |
-| [`ui-ux-pro-max`](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Kho tra cứu thiết kế UI/UX | **nextlevelbuilder** | MIT |
-| [`planning-with-files`](https://github.com/OthmanAdi/planning-with-files) | Giữ kế hoạch trong file để không mất khi hết context | **OthmanAdi** | MIT |
-| [`caveman`](https://github.com/JuliusBrussee/caveman) | Chế độ trả lời cực ngắn | **Julius Brussee** | Apache-2.0 |
-| [`pict-test-designer`](https://github.com/omkamal/pypict-claude-skill) | Thiết kế test case theo cặp (pairwise) | **omkamal** | MIT |
+| Plugin | Dùng để | Tác giả | License | Nên tải? |
+|---|---|---|---|---|
+| [`superpowers`](https://github.com/obra/superpowers) | TDD, debug có hệ thống, viết và chạy plan. Được cài kèm `nk-skills` | **Jesse Vincent** | MIT | [✅ Nên tải](DANH-GIA.md#superpowers) |
+| [`mattpocock-skills`](https://github.com/mattpocock/skills) | Grilling, spec, ticket, domain modeling, prototype | **Matt Pocock** | MIT | [✅ Nên tải](DANH-GIA.md#mattpocock-skills) |
+| [`ui-ux-pro-max`](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Tra cứu thiết kế UI/UX, kèm skill banner, slide, thương hiệu | **nextlevelbuilder** | MIT | [🟡 Tùy nhu cầu](DANH-GIA.md#ui-ux-pro-max) |
+| [`planning-with-files`](https://github.com/OthmanAdi/planning-with-files) | Giữ kế hoạch trong file để không mất khi hết context | **OthmanAdi** | MIT | [🟡 Tùy nhu cầu](DANH-GIA.md#planning-with-files) |
+| [`caveman`](https://github.com/JuliusBrussee/caveman) | Chế độ trả lời cực ngắn, tự bật sau khi cài | **Julius Brussee** | Apache-2.0 | [⏸️ Chưa cần](DANH-GIA.md#caveman) |
+| [`pict-test-designer`](https://github.com/omkamal/pypict-claude-skill) | Thiết kế test case theo cặp (pairwise) | **omkamal** | MIT | [🟡 Tùy nhu cầu](DANH-GIA.md#pict-test-designer) |
 
 > [!WARNING]
-> `superpowers`, `planning-with-files` và `caveman` có hook tự chạy lệnh trên máy bạn. Hãy xem repo gốc trước khi cài.
+> `superpowers`, `planning-with-files` và `caveman` có hook tự chạy lệnh trên máy bạn. Riêng `caveman` tự bật chế độ nói ngắn ngay sau khi cài. Hãy đọc [đánh giá](DANH-GIA.md) và repo gốc trước.
 
 ### Đáng xem thêm
 
 Cài theo hướng dẫn của từng tác giả:
 
-| Skill | Dùng để | Tác giả |
-|---|---|---|
-| [archify](https://github.com/tt-a1i/archify) | Vẽ sơ đồ kiến trúc dạng HTML | **tt-a1i** |
-| [playwright-cli](https://github.com/microsoft/playwright-cli) | Điều khiển trình duyệt bằng lệnh | **Microsoft** |
-| [rattle](https://github.com/anthropics/rattle) | Ngôn ngữ chứng minh chương trình đúng | **Anthropic** |
-| [good-readme](https://github.com/adewale/good-readme) | Viết và soát README | **adewale** |
-| [file-organizer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer) | Dọn dẹp, sắp xếp file | **ComposioHQ** |
-| [prompt-engineering](https://github.com/NeoLabHQ/context-engineering-kit) | Viết prompt, command, skill | **NeoLabHQ** |
+| Skill | Dùng để | Tác giả | Nên tải? |
+|---|---|---|---|
+| [archify](https://github.com/tt-a1i/archify) | Vẽ sơ đồ kiến trúc dạng HTML | **tt-a1i** | ✅ |
+| [playwright-cli](https://github.com/microsoft/playwright-cli) | Điều khiển trình duyệt bằng lệnh | **Microsoft** | ✅ |
+| [rattle](https://github.com/anthropics/rattle) | Ngôn ngữ chứng minh chương trình đúng | **Anthropic** | ⏸️ |
+| [good-readme](https://github.com/adewale/good-readme) | Viết và soát README | **adewale** | ✅ |
+| [git-guardrails-claude-code](https://github.com/mattpocock/skills/tree/main/skills/misc/git-guardrails-claude-code) | Chặn lệnh git nguy hiểm bằng hook | **Matt Pocock** | ✅ |
+| [file-organizer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer) | Dọn dẹp, sắp xếp file | **ComposioHQ** | 🟡 |
+| [prompt-engineering](https://github.com/NeoLabHQ/context-engineering-kit) | Viết prompt, command, skill | **NeoLabHQ** | 🟡 |
 
 ## 🤝 Góp ý và gửi skill hay
 
@@ -137,6 +140,7 @@ Cài theo hướng dẫn của từng tác giả:
 | ✅ | Chia skill thành plugin nhỏ, ghi tác giả từng skill |
 | ✅ | Bản đồ chọn skill và luật tránh chạy chồng |
 | ✅ | Mẫu góp ý và đề xuất skill |
+| ✅ | Đánh giá từng skill của tác giả khác |
 | 💡 | Ví dụ trước và sau cho từng skill |
 | 💡 | Bản tiếng Anh |
 
