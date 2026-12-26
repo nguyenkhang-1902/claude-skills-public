@@ -24,7 +24,7 @@ Spec quyết định *xây gì*, TDD chứng minh *chạy đúng*, skill này đ
    - **Measured, not yet enforced:** số hiện tại và chiều mong muốn (xem ratchet).
    - **Exceptions:** ID, rule, đường dẫn, lý do, người phụ trách, ngày hết hạn (mặc định 90 ngày).
    - Thêm 1 dòng vào `CLAUDE.md`/`AGENTS.md`: đọc CONSTRAINTS.md trước khi viết code, không làm yếu nó để qua kiểm tra.
-4. **Gắn công cụ cho từng khía cạnh, dùng công cụ de facto đã có** (tsc/mypy, eslint/biome/ruff, vitest/jest/pytest-cov, semgrep, gitleaks `--redact`, osv-scanner, lighthouse, axe, dependency-cruiser). **Cài công cụ mới cần người dùng đồng ý trước** (máy 16 GB). Gói thành script `check:fast` (sau mỗi lần sửa, vài giây, chỉ file thay đổi), `check:task` (khi agent xong, dưới 90 giây, coverage dòng thay đổi), `check:full` (CI). CONSTRAINTS.md là nguồn chuẩn; script lệch thì file đúng.
+4. **Gắn công cụ cho từng khía cạnh, dùng công cụ de facto đã có** (tsc/mypy, eslint/biome/ruff, vitest/jest/pytest-cov, semgrep, gitleaks `--redact`, osv-scanner, lighthouse, axe, dependency-cruiser). **Cài công cụ mới cần người dùng đồng ý trước**. Gói thành script `check:fast` (sau mỗi lần sửa, vài giây, chỉ file thay đổi), `check:task` (khi agent xong, dưới 90 giây, coverage dòng thay đổi), `check:full` (CI). CONSTRAINTS.md là nguồn chuẩn; script lệch thì file đúng.
 5. **Chỉ kiểm tra trong diff** và đặt kiểm tra tốn kém ngoài vòng sửa (mutation test toàn repo mất hàng giờ; chỉ file đổi thì dưới 1 phút). Kiểm tra chậm trong vòng nhanh sẽ bị tắt, cổng bị tắt tệ hơn không có cổng.
 
 ## Mặc định khi chưa có ý kiến

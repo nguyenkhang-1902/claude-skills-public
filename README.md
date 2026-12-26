@@ -63,6 +63,8 @@ flowchart LR
 
 ### `nk-skills`: phần lõi, nên cài đầu tiên
 
+> 📘 **Khác gì với skill của tác giả khác, vì sao viết riêng, dùng thế nào?** Đọc [báo cáo chi tiết](BAO-CAO.md).
+
 | Skill | Dùng để | Tác giả |
 |---|---|---|
 | [`using-this-collection`](plugins/nk-skills/skills/using-this-collection/SKILL.md) | Bản đồ chọn skill và luật tránh chạy chồng | Nguyễn Khang |
@@ -71,7 +73,7 @@ flowchart LR
 | [`nk-fix`](plugins/nk-skills/skills/nk-fix/SKILL.md) | Sửa bug: tái hiện, tìm căn nguyên, viết test, sửa | Nguyễn Khang |
 | [`nk-review-ship`](plugins/nk-skills/skills/nk-review-ship/SKILL.md) | Soát code, rà bảo mật rồi phát hành | Nguyễn Khang |
 | [`nk-property-test`](plugins/nk-skills/skills/nk-property-test/SKILL.md) | Test theo hợp đồng cho Python, TypeScript, Java | Nguyễn Khang · cảm hứng từ [Anthropic Rattle](https://github.com/anthropics/rattle) |
-| [`nk-project-conventions`](plugins/nk-skills/skills/nk-project-conventions/SKILL.md) | Khung spec, plan, tasks và quy ước dự án | Nguyễn Khang |
+| [`nk-project-conventions`](plugins/nk-skills/skills/nk-project-conventions/SKILL.md) | Khung spec, plan, tasks và quy ước dự án | Nguyễn Khang · trình tự theo [GitHub spec-kit](https://github.com/github/spec-kit), cách báo cáo subagent theo [Jesse Vincent](https://github.com/obra/superpowers) |
 | [`write-less`](plugins/nk-skills/skills/write-less/SKILL.md) | Chặn code thừa trước khi viết | Nguyễn Khang · chưng cất từ [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) |
 | [`git-sync-helper`](plugins/nk-skills/skills/git-sync-helper/SKILL.md) | Pull, commit, push an toàn, không force push | Nguyễn Khang |
 | [`nk-handoff`](plugins/nk-skills/skills/nk-handoff/SKILL.md) | Bàn giao việc dở sang phiên khác | Nguyễn Khang |

@@ -318,7 +318,7 @@ Khi gặp 1 kit/skill-pack/thư viện mới (vd tải về 1 boilerplate, 1 b�
 
 | Nhóm | Tiêu chí | Hành động |
 |---|---|---|
-| 🟢 **Khuyên dùng** | Khớp thẳng stack hiện tại (Python/AI-RAG/Neo4j/Docker/git/prompt engineering), không cần API key trả phí mới, không tốn thêm RAM đáng kể trên máy 16GB, không trùng skill/quy trình đã có | Dùng ngay, có thể đưa vào bộ skill chuẩn |
+| 🟢 **Khuyên dùng** | Khớp thẳng stack hiện tại của dự án, không cần API key trả phí mới, không tốn thêm RAM đáng kể trên máy của bạn, không trùng skill/quy trình đã có | Dùng ngay, có thể đưa vào bộ skill chuẩn |
 | 🟡 **Có thể cần** | Chỉ phục vụ 1 loại task cụ thể chưa chắc xảy ra (vd cần UI, cần trích PDF/docx, cần xử lý ảnh/video), đòi hỏi API key/thư viện ngoài, hoặc đúng domain nhưng chưa đủ ưu tiên | Ghi chú lại, chỉ bật/cài khi task thật sự chạm tới — không bật mặc định toàn cục |
 | 🔴 **Không cần** | Ngoài phạm vi dự án hiện tại (game/3D/mobile/e-commerce/marketing-design...), hoặc chức năng trùng lặp skill/quy trình đã có sẵn (vd 1 kanban board trùng `TIEN_DO.md`) | Bỏ qua, không cài — tránh phình bộ skill và tốn context |
 

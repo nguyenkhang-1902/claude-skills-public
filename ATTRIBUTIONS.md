@@ -14,7 +14,7 @@ Nếu bạn là tác giả và muốn sửa hoặc gỡ phần ghi công, hãy [
 | [`nk-fix`](plugins/nk-skills/skills/nk-fix/SKILL.md) | Sửa bug: tái hiện, tìm căn nguyên, viết test, sửa | Nguyễn Khang |
 | [`nk-review-ship`](plugins/nk-skills/skills/nk-review-ship/SKILL.md) | Soát code, rà bảo mật rồi phát hành | Nguyễn Khang |
 | [`nk-property-test`](plugins/nk-skills/skills/nk-property-test/SKILL.md) | Test theo hợp đồng cho Python, TypeScript, Java | Nguyễn Khang · cảm hứng từ [Anthropic Rattle](https://github.com/anthropics/rattle) |
-| [`nk-project-conventions`](plugins/nk-skills/skills/nk-project-conventions/SKILL.md) | Khung spec, plan, tasks và quy ước dự án | Nguyễn Khang |
+| [`nk-project-conventions`](plugins/nk-skills/skills/nk-project-conventions/SKILL.md) | Khung spec, plan, tasks và quy ước dự án | Nguyễn Khang · trình tự theo [GitHub spec-kit](https://github.com/github/spec-kit), cách báo cáo subagent theo [Jesse Vincent](https://github.com/obra/superpowers) |
 | [`write-less`](plugins/nk-skills/skills/write-less/SKILL.md) | Chặn code thừa trước khi viết | Nguyễn Khang · chưng cất từ [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) |
 | [`git-sync-helper`](plugins/nk-skills/skills/git-sync-helper/SKILL.md) | Pull, commit, push an toàn, không force push | Nguyễn Khang |
 | [`nk-handoff`](plugins/nk-skills/skills/nk-handoff/SKILL.md) | Bàn giao việc dở sang phiên khác | Nguyễn Khang |
@@ -49,6 +49,7 @@ Không có file nào của các plugin này nằm trong repo.
 |---|---|---|
 | [agent-skills](THIRD_PARTY_LICENSES/addyosmani-agent-skills.txt) | Addy Osmani | cả 4 skill của `nk-quality` |
 | [ponytail](THIRD_PARTY_LICENSES/ponytail.txt) | DietrichGebert | `write-less` |
-| [superpowers](THIRD_PARTY_LICENSES/superpowers.txt) | Jesse Vincent | `nk-think` |
+| [superpowers](THIRD_PARTY_LICENSES/superpowers.txt) | Jesse Vincent | `nk-think`, `nk-project-conventions` |
 | [mattpocock/skills](THIRD_PARTY_LICENSES/mattpocock-skills.txt) | Matt Pocock | `nk-think` |
 | [antialgorithm](THIRD_PARTY_LICENSES/antialgorithm.txt) | mankidev | `nk-think` |
+| [spec-kit](THIRD_PARTY_LICENSES/spec-kit.txt) | GitHub | `nk-project-conventions` |

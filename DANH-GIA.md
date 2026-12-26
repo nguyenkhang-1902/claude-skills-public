@@ -27,7 +27,7 @@ Cài plugin là cài **toàn bộ** skill bên trong. Cột đánh giá ở từ
 
 ### Đã có skill tương tự trong repo này
 
-Nếu đã cài `nk-skills`, bạn có sẵn các skill bên trái. Chỉ tải thêm bên phải khi cần đúng phần khác biệt.
+Nếu đã cài `nk-skills`, bạn có sẵn các skill bên trái. Chỉ tải thêm bên phải khi cần đúng phần khác biệt. So sánh chi tiết nằm trong [báo cáo](BAO-CAO.md).
 
 | Đã có | Skill tương tự của tác giả khác | Khi nào vẫn nên tải thêm |
 |---|---|---|

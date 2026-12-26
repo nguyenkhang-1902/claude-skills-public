@@ -24,4 +24,4 @@ Trả về **đúng 1 dòng**. Không tiêu đề, không "Tóm tắt:", không 
 ## Cách làm
 Không gọi công cụ, không ghi file — chỉ dựa vào hội thoại. Chỉ khi ngữ cảnh bị nén và không đủ căn cứ mới chạy 1 lần `git log --oneline -10` để đối chiếu.
 
-Ví dụ: `Vendor 3 skill (archify, planning-with-files, caveman) vào repo, dọn gói cài thừa và gỡ nhãn công ty khỏi docs; push xong (còn dở: GitHub connector lỗi OAuth).`
+Ví dụ: `Vendor 3 skill (archify, planning-with-files, caveman) vào repo, dọn gói cài thừa và sửa docs; push xong (còn dở: đăng nhập GitHub bị lỗi).`
