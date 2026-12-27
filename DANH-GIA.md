@@ -124,6 +124,12 @@ Nhiều skill ngắn và rõ việc. Hơn một nửa phải gõ tay mới chạ
 
 Kho dữ liệu thiết kế lớn, tra bằng script Python. Nên tải nếu bạn hay làm giao diện, không cần nếu chỉ viết backend. Cả 7 skill đều tự bật nên chiếm chỗ kể cả khi không dùng.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/990fab94e83bd0d1d1e7815bbfd1a0599dca398b/screenshots/website.png" width="75%" alt="Trang giới thiệu UI UX Pro Max: nền tối, liệt kê số phong cách, bảng màu, cặp font">
+</p>
+
+*Trang giới thiệu của skill, không phải giao diện do skill tạo ra. Ảnh: [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill).*
+
 | Skill | Dùng để | Đánh giá |
 |---|---|---|
 | `ui-ux-pro-max` | Tra phong cách, màu, font, nguyên tắc UX | ✅ Phần giá trị nhất của bộ |
@@ -221,6 +227,12 @@ Hai cách này **không mạnh ngang nhau**:
 | [prompt-engineering](https://github.com/NeoLabHQ/context-engineering-kit) | NeoLabHQ | Kỹ thuật viết prompt cho người và cho agent | 🟡 Khi bạn hay viết prompt. License GPL-3.0 |
 | [file-organizer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer) | ComposioHQ | Dọn thư mục, tìm file trùng | 🟡 Thỉnh thoảng mới cần. Hãy xem kỹ danh sách trước khi cho xóa |
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tt-a1i/archify/ab678e7194050b6ee8bdf7d834b04c43b83b4ffb/docs/assets/archify-demo-reach.png" width="75%" alt="Sơ đồ luồng làm việc của agent do archify vẽ, bấm vào một khối để xem các khối liên quan">
+</p>
+
+*Sơ đồ mẫu do archify vẽ, bấm vào từng khối để xem liên kết. Ảnh: [tt-a1i/archify](https://github.com/tt-a1i/archify).*
+
 ## Skill chắt lọc từ Addy Osmani
 
 Bốn skill này đã nằm trong plugin `nk-quality`. [Bản gốc](https://github.com/addyosmani/agent-skills) bằng tiếng Anh, đầy đủ hơn.
@@ -237,6 +249,19 @@ Bốn skill này đã nằm trong plugin `nk-quality`. [Bản gốc](https://git
 **[fursonek/smooth](https://github.com/fursonek/smooth)** · tác giả fursonek · GPL-3.0 · 🟡 Tùy nhu cầu
 
 Đây là app Windows, không phải skill. Nó thay taskbar, Start và Alt+Tab của Windows 11, viết bằng Rust. Đánh giá này xem bản **v0.6.0** (26/12/2026): đọc README, lướt vài file mã nguồn và cài thử, **chưa** kiểm tra bảo mật toàn bộ.
+
+<p align="center">
+  <a href="https://github.com/fursonek/smooth"><img src="https://raw.githubusercontent.com/fursonek/smooth/f8599a83c7216d11eca02cb884f4af203839281f/docs/images/dark.jpg" width="49%" alt="smooth giao diện tối: cài đặt nhanh, bảng chính và Start nằm trên thanh taskbar mới"></a>
+  <a href="https://github.com/fursonek/smooth"><img src="https://raw.githubusercontent.com/fursonek/smooth/f8599a83c7216d11eca02cb884f4af203839281f/docs/images/light.jpg" width="49%" alt="smooth giao diện sáng: thời tiết, bảng chính và Start"></a>
+</p>
+
+*smooth, giao diện tối và sáng. Ảnh: [fursonek/smooth](https://github.com/fursonek/smooth).*
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/fursonek/smooth/f8599a83c7216d11eca02cb884f4af203839281f/docs/images/clipboard.jpg" width="75%" alt="smooth: danh sách những gì đã copy và ảnh chụp màn hình vừa tạo">
+</p>
+
+*Lịch sử copy và ảnh chụp màn hình. Ảnh: [fursonek/smooth](https://github.com/fursonek/smooth).*
 
 | Điểm tốt | Điểm cần cân nhắc |
 |---|---|

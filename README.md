@@ -137,6 +137,13 @@ Cài theo hướng dẫn của từng tác giả:
 |---|---|---|---|---|
 | [smooth](https://github.com/fursonek/smooth) | Thay taskbar, Start và Alt+Tab của Windows 11 bằng giao diện mượt, đẹp hơn | **fursonek** | GPL-3.0 | [🟡](DANH-GIA.md#smooth) |
 
+<p align="center">
+  <a href="https://github.com/fursonek/smooth"><img src="https://raw.githubusercontent.com/fursonek/smooth/f8599a83c7216d11eca02cb884f4af203839281f/docs/images/dark.jpg" width="49%" alt="smooth giao diện tối: cài đặt nhanh, bảng chính và Start nằm trên thanh taskbar mới"></a>
+  <a href="https://github.com/fursonek/smooth"><img src="https://raw.githubusercontent.com/fursonek/smooth/f8599a83c7216d11eca02cb884f4af203839281f/docs/images/light.jpg" width="49%" alt="smooth giao diện sáng: thời tiết, bảng chính và Start"></a>
+</p>
+
+*smooth, giao diện tối và sáng. Ảnh: [fursonek/smooth](https://github.com/fursonek/smooth).*
+
 > [!WARNING]
 > `smooth` còn rất mới, file chưa có chữ ký số và từng bị Microsoft Defender báo trojan ở bản cũ. Hãy đọc [đánh giá và cách tải an toàn](DANH-GIA.md#smooth) trước.
 
