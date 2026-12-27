@@ -232,6 +232,32 @@ Bốn skill này đã nằm trong plugin `nk-quality`. [Bản gốc](https://git
 | `constraint-driven-development` | Chốt ngưỡng chất lượng, bắt việc hạ chuẩn âm thầm | 🟡 Dự án làm lâu dài |
 | `observability-and-instrumentation` | Log, metric, cảnh báo | 🟡 Khi có dịch vụ chạy thật |
 
+## smooth
+
+**[fursonek/smooth](https://github.com/fursonek/smooth)** · tác giả fursonek · GPL-3.0 · 🟡 Tùy nhu cầu
+
+Đây là app Windows, không phải skill. Nó thay taskbar, Start và Alt+Tab của Windows 11, viết bằng Rust. Đánh giá này xem bản **v0.6.0** (26/12/2026): đọc README, lướt vài file mã nguồn và cài thử, **chưa** kiểm tra bảo mật toàn bộ.
+
+| Điểm tốt | Điểm cần cân nhắc |
+|---|---|
+| Một file khoảng 4 MB, không cần quyền admin | Dự án mới ra đời ngày 24/12/2026 |
+| Có tiếng Việt từ v0.6.0 | File chưa có chữ ký số, Windows có thể cảnh báo |
+| Có tiến trình canh để trả lại taskbar khi app lỗi | Nhiều người báo Defender chặn v0.4.1 và v0.5.0 vì nghi trojan. Tác giả nói là báo nhầm |
+| README ghi không thu thập dữ liệu | Nghe phím bấm, đọc clipboard và thông báo |
+| v0.6.0 có bằng chứng build từ mã nguồn công khai | Chưa thử với bộ gõ như Unikey. Cài xong tự bật cùng Windows |
+
+**Hợp với:** người dùng Windows 11 x64 thích giao diện đẹp và chấp nhận app còn mới. **Không nên** cài lên máy công ty khi chưa hỏi bộ phận IT.
+
+Cách tải an toàn, cần [GitHub CLI](https://cli.github.com):
+
+```powershell
+gh release download v0.6.0 --repo fursonek/smooth --pattern smooth.exe --dir "$HOME\Downloads\smooth"
+gh attestation verify "$HOME\Downloads\smooth\smooth.exe" --repo fursonek/smooth
+& "$HOME\Downloads\smooth\smooth.exe" --try
+```
+
+Dòng 2 phải báo thành công mới chạy dòng 3. `--try` chạy cạnh taskbar cũ, chưa cài gì. Ưng thì chạy lại với `--install`, gỡ bằng `--uninstall`. Nếu Defender chặn thì dừng, đừng thêm ngoại lệ.
+
 ## Chưa biết chọn gì?
 
 - **Mới bắt đầu:** chỉ cần `nk-skills`, superpowers đã đi kèm.

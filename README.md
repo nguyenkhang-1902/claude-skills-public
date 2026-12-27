@@ -129,6 +129,17 @@ Cài theo hướng dẫn của từng tác giả:
 | [file-organizer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer) | Dọn dẹp, sắp xếp file | **ComposioHQ** | 🟡 |
 | [prompt-engineering](https://github.com/NeoLabHQ/context-engineering-kit) | Viết prompt, command, skill | **NeoLabHQ** | 🟡 |
 
+### 🖥️ Giao diện đẹp cho máy
+
+Đây là app cho máy tính, **không phải skill**. Repo này chỉ dẫn link, không chứa file cài:
+
+| App | Dùng để | Tác giả | License | Nên tải? |
+|---|---|---|---|---|
+| [smooth](https://github.com/fursonek/smooth) | Thay taskbar, Start và Alt+Tab của Windows 11 bằng giao diện mượt, đẹp hơn | **fursonek** | GPL-3.0 | [🟡](DANH-GIA.md#smooth) |
+
+> [!WARNING]
+> `smooth` còn rất mới, file chưa có chữ ký số và từng bị Microsoft Defender báo trojan ở bản cũ. Hãy đọc [đánh giá và cách tải an toàn](DANH-GIA.md#smooth) trước.
+
 ## 🤝 Góp ý và gửi skill hay
 
 - 💡 [Đề xuất một skill](https://github.com/nguyenkhang-1902/claude-skills-public/issues/new?template=de-xuat-skill.yml)
