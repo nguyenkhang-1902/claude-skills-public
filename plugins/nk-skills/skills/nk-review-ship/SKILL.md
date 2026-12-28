@@ -13,11 +13,11 @@ metadata:
 → **`/code-review`**: correctness, bug, edge case, xử lý lỗi. Sửa các phát hiện trước khi đi tiếp.
 
 ## Bước 2 — Review trục GỌN-ĐẸP
-→ **`/simplify`** + **`write-less`**: reuse, đơn giản hoá, hiệu quả, đúng "altitude" + soi bẫy over-engineer (component/dep/trừu-tượng-hoá thừa). Đây là **lượt riêng**, không gộp với Bước 1.
+→ **`/simplify`** (kèm `ponytail:ponytail-review` nếu đã cài): reuse, đơn giản hoá, hiệu quả, đúng "altitude" + soi bẫy over-engineer (component/dep/trừu-tượng-hoá thừa). Đây là **lượt riêng**, không gộp với Bước 1.
 
 ## Bước 3 — Rà bảo mật
 - App có đăng nhập, phân quyền → rà đủ: secret chỉ ở env · enforce server · deny-by-default/fail-closed · IDOR · sanitize HTML · chống leo thang quyền.
-- App thường → rà secret lộ, injection, input chưa validate. (Nếu đã cài `security-scan`/`ck-security` thì dùng.)
+- App thường → rà secret lộ, injection, input chưa validate. Dùng `/security-review`.
 
 ## Bước 4 — Commit & Push an toàn
 → **`git-sync-helper`**: quét secret → commit → **rebase trước** → push thường (**không force**) → **hỏi trước khi push**.

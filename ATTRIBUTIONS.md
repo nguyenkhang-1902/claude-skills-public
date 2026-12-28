@@ -10,12 +10,11 @@ Nếu bạn là tác giả và muốn sửa hoặc gỡ phần ghi công, hãy [
 |---|---|---|
 | [`using-this-collection`](plugins/nk-skills/skills/using-this-collection/SKILL.md) | Bản đồ chọn skill và luật tránh chạy chồng | Nguyễn Khang |
 | [`nk-think`](plugins/nk-skills/skills/nk-think/SKILL.md) | Suy luận, chốt thiết kế trước khi code | Nguyễn Khang · ý tưởng từ [Jesse Vincent](https://github.com/obra/superpowers), [Matt Pocock](https://github.com/mattpocock/skills), [mankidev](https://github.com/mankidev/antialgorithm) |
-| [`nk-feature`](plugins/nk-skills/skills/nk-feature/SKILL.md) | Làm tính năng mới từ ý tưởng tới commit | Nguyễn Khang |
-| [`nk-fix`](plugins/nk-skills/skills/nk-fix/SKILL.md) | Sửa bug: tái hiện, tìm căn nguyên, viết test, sửa | Nguyễn Khang |
+| [`nk-feature`](plugins/nk-skills/skills/nk-feature/SKILL.md) | Làm tính năng mới từ ý tưởng tới commit | Nguyễn Khang · thang 7 bậc từ [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) |
+| [`nk-fix`](plugins/nk-skills/skills/nk-fix/SKILL.md) | Sửa bug: tái hiện, tìm căn nguyên, viết test, sửa | Nguyễn Khang · cách xử lý bug chập chờn từ [Matt Pocock](https://github.com/mattpocock/skills) |
 | [`nk-review-ship`](plugins/nk-skills/skills/nk-review-ship/SKILL.md) | Soát code, rà bảo mật rồi phát hành | Nguyễn Khang |
 | [`nk-property-test`](plugins/nk-skills/skills/nk-property-test/SKILL.md) | Test theo hợp đồng cho Python, TypeScript, Java | Nguyễn Khang · cảm hứng từ [Anthropic Rattle](https://github.com/anthropics/rattle) |
 | [`nk-project-conventions`](plugins/nk-skills/skills/nk-project-conventions/SKILL.md) | Khung spec, plan, tasks và quy ước dự án | Nguyễn Khang · trình tự theo [GitHub spec-kit](https://github.com/github/spec-kit), cách báo cáo subagent theo [Jesse Vincent](https://github.com/obra/superpowers) |
-| [`write-less`](plugins/nk-skills/skills/write-less/SKILL.md) | Chặn code thừa trước khi viết | Nguyễn Khang · chưng cất từ [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) |
 | [`git-sync-helper`](plugins/nk-skills/skills/git-sync-helper/SKILL.md) | Pull, commit, push an toàn, không force push | Nguyễn Khang |
 | [`nk-handoff`](plugins/nk-skills/skills/nk-handoff/SKILL.md) | Bàn giao việc dở sang phiên khác | Nguyễn Khang |
 | [`nk-recap`](plugins/nk-skills/skills/nk-recap/SKILL.md) | Tóm tắt cả phiên trong một dòng | Nguyễn Khang |
@@ -48,7 +47,7 @@ Không có file nào của các plugin này nằm trong repo.
 | Nguồn | Tác giả | Dùng trong |
 |---|---|---|
 | [agent-skills](THIRD_PARTY_LICENSES/addyosmani-agent-skills.txt) | Addy Osmani | cả 4 skill của `nk-quality` |
-| [ponytail](THIRD_PARTY_LICENSES/ponytail.txt) | DietrichGebert | `write-less` |
+| [ponytail](THIRD_PARTY_LICENSES/ponytail.txt) | DietrichGebert | `nk-feature` |
 | [superpowers](THIRD_PARTY_LICENSES/superpowers.txt) | Jesse Vincent | `nk-think`, `nk-project-conventions` |
 | [mattpocock/skills](THIRD_PARTY_LICENSES/mattpocock-skills.txt) | Matt Pocock | `nk-think` |
 | [antialgorithm](THIRD_PARTY_LICENSES/antialgorithm.txt) | mankidev | `nk-think` |

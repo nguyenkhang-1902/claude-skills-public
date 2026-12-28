@@ -12,6 +12,13 @@ metadata:
 ## Bước 1 — Debug hệ thống (KHÔNG đoán)
 → Gọi **`superpowers:systematic-debugging`**. Tái hiện lỗi → cô lập vùng nghi ngờ → tìm **căn nguyên** trước khi đề xuất fix. Không sửa khi chưa hiểu vì sao hỏng.
 
+> **Bug lúc có lúc không, hoặc chạy chậm dần:** trước khi đoán nguyên nhân, dựng **một lệnh** tái hiện đúng triệu chứng trong vài giây.
+> - Lỗi chập chờn: chạy lặp nhiều lần, cố định thời gian và số ngẫu nhiên để tỷ lệ gặp lỗi đủ cao.
+> - Lỗi hiệu năng: đo mốc ban đầu, mỗi lần chỉ đổi một thứ rồi đo lại.
+> - Sau đó cắt dần dữ liệu và bước, tới khi bỏ thêm gì nữa là hết lỗi.
+>
+> *(Ý từ `diagnosing-bugs` của [Matt Pocock](https://github.com/mattpocock/skills), MIT.)*
+
 ## Bước 2 — TDD: test đỏ trước, sửa cho xanh
 → Gọi **`superpowers:test-driven-development`**. Viết 1 test **tái hiện đúng bug** (đỏ) → sửa code tối thiểu để xanh → giữ test đó làm hàng rào chống tái phát.
 

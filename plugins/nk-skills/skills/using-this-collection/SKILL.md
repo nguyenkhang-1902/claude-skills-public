@@ -30,7 +30,7 @@ Việc của skill này là chọn skill và nói lý do trong một câu, rồi
 | "Code xong rồi, soát giúp", "phát hành" | `nk-review-ship` | gọi lẻ từng lượt review |
 | "Dựng dự án mới", "viết spec" | `nk-project-conventions` | |
 | "Test kỹ hàm này" | `nk-property-test` | |
-| "Code này có thừa không" | `write-less` | |
+| "Code này có thừa không" | `/simplify` | plugin `ponytail` |
 | "Pull", "commit", "push" | `git-sync-helper` | |
 | "Mai làm tiếp", "bàn giao" | `nk-handoff` | |
 | "Tóm lại nãy giờ làm gì" | `nk-recap` | |

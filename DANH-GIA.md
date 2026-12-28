@@ -36,7 +36,6 @@ Nếu đã cài `nk-skills`, bạn có sẵn các skill bên trái. Chỉ tải 
 | `nk-property-test` | [`rattle`](#rattle-và-antt) | Cần **chứng minh** chương trình đúng, không chỉ kiểm bằng nhiều mẫu |
 | `nk-handoff` | `handoff`, `planning-with-files` | Muốn tiến độ được ghi liên tục, không chỉ lúc bàn giao (`planning-with-files`) |
 | `nk-project-conventions` | `to-spec`, `to-tickets`, `writing-plans` | Muốn đẩy spec và ticket thẳng lên GitHub Issues (`to-spec`, `to-tickets`) |
-| `write-less` | `lean-build` | Không cần |
 | `using-this-collection` | `ask-matt` | Đang dùng nhiều skill của Matt Pocock |
 
 ---

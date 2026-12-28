@@ -21,13 +21,13 @@ Skill này **điều phối** (gọi lần lượt các skill khác), không t�
 
 ## Bước 3 — Thi công (từng task một)
 Làm lần lượt từng task theo plan, không nhảy cóc. Ưu tiên đơn vị nhỏ, rõ interface. Bám convention code của dự án.
-> **Trước khi viết:** chạy thang 7 bậc của **`write-less`** (cần tồn tại? → có sẵn trong repo? → stdlib/native/dep đã cài? → 1 dòng? → mới viết tối thiểu) — chặn code thừa từ đầu.
+> **Trước khi viết:** đi thang 7 bậc, gọi `ponytail:ponytail` nếu đã cài plugin **ponytail** (cần tồn tại? → có sẵn trong repo? → stdlib/native/dep đã cài? → 1 dòng? → mới viết tối thiểu) — chặn code thừa từ đầu.
 > **Task độc lập → chạy SONG SONG:** khi plan có nhiều mảng không phụ thuộc (frontend/backend, hoặc build + hạ tầng) → bung **nhiều subagent trong 1 message** (mỗi cái context riêng, nhanh hơn tuần tự).
 > Giao việc cho subagent (brief, báo cáo 4 trạng thái, leo thang sau 3 lần thất bại, **ghi nhật ký mỗi subagent** làm gì/vì sao/kết quả vào `research.md`/`findings.md`) → theo `references/subagent-protocol.md` của skill `nk-project-conventions` (mục 6).
 > Cần TDD cho phần logic quan trọng → dùng `superpowers:test-driven-development` (viết test trước).
 
 ## Bước 4 — Làm gọn (trục gọn-đẹp) — TRƯỚC khi test
-**`/simplify`** + **`write-less`**: reuse, đơn giản hoá, hiệu quả + soi bẫy over-engineer (component khi HTML đủ, dep khi stdlib đủ, trừu tượng hoá sớm).
+**`/simplify`** (kèm `ponytail:ponytail-review` nếu đã cài): reuse, đơn giản hoá, hiệu quả + soi bẫy over-engineer (component khi HTML đủ, dep khi stdlib đủ, trừu tượng hoá sớm).
 > Làm ở đây vì test phải chạy trên **code cuối cùng**. Làm gọn sau khi test xong thì phải test lại.
 
 ## Bước 5 — Test (trên code đã gọn)

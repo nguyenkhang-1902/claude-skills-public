@@ -20,7 +20,6 @@
 | [`nk-property-test`](#nk-property-test) | `rattle` | Dùng được cho Python, TypeScript, Java |
 | [`nk-project-conventions`](#nk-project-conventions) | GitHub spec-kit, `writing-plans` | Có sẵn khuôn file tiếng Việt và cách làm nhóm |
 | [`nk-handoff`](#nk-handoff) | `handoff` | Bắt buộc có bằng chứng, ghi cả cách đã thử mà hỏng |
-| [`write-less`](#write-less) | `ponytail` | Chỉ là một trạm kiểm, không bật suốt phiên |
 | [`git-sync-helper`](#git-sync-helper) | `git-guardrails-claude-code` | Hướng dẫn cả quy trình, không chỉ chặn lệnh |
 | [`nk-recap`](#nk-recap), [`nk-sheet-chitieu`](#nk-sheet-chitieu) | Không thấy skill tương tự trong số đã đánh giá | Giải quyết việc nhỏ, cụ thể |
 | [4 skill `nk-quality`](#bốn-skill-trong-nk-quality) | Bản gốc của Addy Osmani | Rút gọn, viết lại bằng tiếng Việt |
@@ -48,7 +47,7 @@ flowchart LR
 
 - **Cứ nói bình thường.** "Trang này bị lỗi" là đủ để Claude nghĩ tới `nk-fix`.
 - **Muốn chắc chắn thì gọi tên**, ví dụ `/nk-skills:nk-fix`.
-- **Mỗi lúc chỉ một skill cầm lái.** `nk-feature` tự gọi `nk-think`, `write-less`, `git-sync-helper` đúng lúc, bạn không cần gọi thêm.
+- **Mỗi lúc chỉ một skill cầm lái.** `nk-feature` tự gọi `nk-think`, `git-sync-helper` đúng lúc, bạn không cần gọi thêm.
 - **Việc nhỏ thì không cần skill nào.** Sửa một dòng mà chạy cả quy trình chỉ tốn thời gian.
 
 ---
@@ -174,20 +173,6 @@ flowchart LR
 - Phiên hiện tại không bị xóa. File bàn giao không tự commit.
 
 **Khi nào nên dùng của họ:** chỉ cần ghi nhanh thì dùng `handoff`. Muốn tiến độ được ghi liên tục thì dùng `planning-with-files`.
-
-## write-less
-
-**Làm gì:** trước khi viết code, đi qua 7 câu hỏi: có cần không, đã có sẵn chưa, thư viện chuẩn làm được không, và tiếp tục cho tới khi thật sự phải viết.
-
-**Khác gì:** thang 7 bậc là của [ponytail](https://github.com/DietrichGebert/ponytail). Ponytail có thể bật suốt phiên, kèm nhiều mức độ và skill phụ. `write-less` chỉ là một trạm kiểm, được gọi trước khi viết và khi soát.
-
-**Tại sao viết riêng:** để `nk-feature` và `nk-review-ship` gọi đúng lúc mà không đổi cách làm việc của cả phiên.
-
-**Dùng thế nào**
-- Nói: *"Code này có thừa không?"*, hoặc để `nk-feature` tự gọi.
-- Không bao giờ cắt phần kiểm đầu vào, xử lý lỗi hay bảo mật.
-
-**Khi nào nên dùng của họ:** muốn luôn giữ kỷ luật này trong mọi câu trả lời thì cài ponytail.
 
 ## git-sync-helper
 
