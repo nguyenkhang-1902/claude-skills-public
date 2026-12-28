@@ -29,7 +29,10 @@ Việc của skill này là chọn skill và nói lý do trong một câu, rồi
 | "Bị lỗi", "test fail" | `nk-fix` | `superpowers:systematic-debugging`, `diagnosing-bugs` |
 | "Code xong rồi, soát giúp", "phát hành" | `nk-review-ship` | gọi lẻ từng lượt review |
 | "Dựng dự án mới", "viết spec" | `nk-project-conventions` | |
+| "Test gì đây", "test đủ chưa" | `nk-test-plan` | |
 | "Test kỹ hàm này" | `nk-property-test` | |
+| "Có an toàn không", "rà bảo mật" | `nk-security` | `/security-review` (chỉ soi phần vừa sửa) |
+| "Context sắp đầy", "ghi lại bài học" | `nk-memory` | |
 | "Code này có thừa không" | `/simplify` | plugin `ponytail` |
 | "Pull", "commit", "push" | `git-sync-helper` | |
 | "Mai làm tiếp", "bàn giao" | `nk-handoff` | |
@@ -50,5 +53,7 @@ Skill được chọn chưa cài thì nói rõ và đưa lệnh cài, không gi�
 ## Luồng đầy đủ
 
 `nk-think` → `nk-feature` (spec, code, làm gọn, test, review) → `nk-review-ship`
+
+**Dự án mới:** `nk-think` → `nk-project-conventions` (hỏi đủ 8 câu) → viết spec, người dùng duyệt → `constraint-driven-development` → `nk-test-plan` → `nk-feature` cho từng chức năng → `nk-security` → `nk-review-ship`. Mỗi lần chỉ nêu bước kế tiếp, không chạy một mạch.
 
 Việc nhỏ, rõ ràng thì làm luôn, không cần skill nào.

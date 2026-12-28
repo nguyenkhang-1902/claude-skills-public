@@ -243,6 +243,42 @@ Bốn skill này đã nằm trong plugin `nk-quality`. [Bản gốc](https://git
 | `constraint-driven-development` | Chốt ngưỡng chất lượng, bắt việc hạ chuẩn âm thầm | 🟡 Dự án làm lâu dài |
 | `observability-and-instrumentation` | Log, metric, cảnh báo | 🟡 Khi có dịch vụ chạy thật |
 
+## ECC
+
+[affaan-m/ECC](https://github.com/affaan-m/ECC) · **Affaan Mustafa** · MIT · 🟡 **Lấy lẻ, đừng cài cả bộ**
+
+**Là gì:** kho rất lớn: hơn 300 skill, kèm agent, command và hook. Ba skill `nk-security`, `nk-test-plan`, `nk-memory` và bước xét production của `nk-review-ship` viết lại từ đây.
+
+**Vì sao không nên cài cả bộ** (thử ở bản 2.2.3, tháng 12/2026)
+- Quá nhiều skill nên Claude phải cắt bớt mô tả. Trong lần thử, 20 trên 65 skill đang có bị mất mô tả, tức Claude khó biết lúc nào nên gọi.
+- Nhiều hook chạy ở hầu hết thao tác, có hook chặn lần sửa đầu tiên của mỗi file.
+- Hook ghi lại lệnh đã chạy ra file trên máy. Key giả đúng mẫu thì được che, mật khẩu viết bằng câu tiếng Việt thì không.
+
+**Nên lấy lẻ**
+
+| Skill | Khi nào |
+|---|---|
+| [loop-design-check](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/loop-design-check/SKILL.md) | Cho agent tự chạy nhiều vòng |
+| [regex-vs-llm-structured-text](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/regex-vs-llm-structured-text/SKILL.md) | Tách dữ liệu từ văn bản có cấu trúc |
+| [database-migrations](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/database-migrations/SKILL.md) | Đổi cấu trúc bảng trên production |
+| [prisma-patterns](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/prisma-patterns/SKILL.md) | Dùng Prisma |
+| [fastapi-patterns](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/fastapi-patterns/SKILL.md), [docker-patterns](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/docker-patterns/SKILL.md) | Viết FastAPI, Docker |
+
+**Ngoài skill, ECC còn bốn phần**
+
+Nhìn như một công ty: skill là *sách hướng dẫn*, rules là *nội quy treo tường*, hook là *cổng bảo vệ*, MCP là *đường dây ra ngoài*. **Harness là cả bộ máy** bao quanh model, gồm bốn thứ đó cộng với vòng lặp, bộ chấm và trí nhớ.
+
+| Phần | Có gì | Nên lấy gì |
+|---|---|---|
+| **Hook** (32 lệnh tự chạy) | Chặn lệnh nguy hiểm, giữ file cấu hình, nhắc nén context, ghi chi phí | 🟡 Mượn ý "không cho AI sửa file cấu hình lint để qua cổng kiểm". Đừng bật cả bộ, nó chạy ở hầu hết thao tác |
+| **Rules** (122 file, 22 nhóm ngôn ngữ) | Quy ước viết code, test, bảo mật, git | 🟡 Mượn cách gắn `paths:` để luật chỉ nạp khi mở đúng loại file. Nhóm `common` nặng khoảng 20KB và nạp ở mọi phiên |
+| **MCP** (danh mục 38 máy chủ) | GitHub, Jira, Supabase, tìm web, trình duyệt... | 🟡 Đây là danh mục để chọn. Mỗi dự án chỉ bật cái đang dùng, và rà trước vì MCP chạy code hoặc gửi dữ liệu ra ngoài |
+| **Harness** | Cách thiết kế công cụ cho agent, vòng lặp viết và chấm, agent tự chạy | 🟢 [agent-harness-construction](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/agent-harness-construction/SKILL.md) ngắn, hợp khi tự làm agent. 🔴 `autonomous-agent-harness` cho agent chạy không người trông, chưa nên dùng |
+
+Phần này là nhận xét sau khi đọc, chưa chạy thử từng hook hay từng máy chủ MCP.
+
+**Cách lấy lẻ:** đọc `SKILL.md` ở link trên trước, tải repo gốc, rồi chép đúng folder skill đó vào `.claude/skills/` của dự án.
+
 ## smooth
 
 **[fursonek/smooth](https://github.com/fursonek/smooth)** · tác giả fursonek · GPL-3.0 · 🟡 Tùy nhu cầu

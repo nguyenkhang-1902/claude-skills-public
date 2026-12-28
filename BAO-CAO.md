@@ -17,6 +17,9 @@
 | [`nk-feature`](#nk-feature) | `subagent-driven-development`, `implement` | Nối cả chuỗi từ ý tưởng tới commit |
 | [`nk-fix`](#nk-fix) | `systematic-debugging`, `diagnosing-bugs` | Lo cả phần sau khi tìm ra lỗi |
 | [`nk-review-ship`](#nk-review-ship) | `requesting-code-review`, `finishing-a-development-branch` | Soát hai lượt riêng, thêm bước bảo mật |
+| [`nk-security`](#nk-security) | `security-review`, `agent-security-hardening` (ECC) | Một cửa vào cho web, app có LLM, MCP và hạ tầng |
+| [`nk-test-plan`](#nk-test-plan) | `ai-regression-testing`, `eval-harness` (ECC) | Chọn loại test trước, không nhảy vào viết ngay |
+| [`nk-memory`](#nk-memory) | `strategic-compact`, `growth-log` (ECC) | Chỉ rõ thông tin nào ghi vào đâu, không cài hook |
 | [`nk-property-test`](#nk-property-test) | `rattle` | Dùng được cho Python, TypeScript, Java |
 | [`nk-project-conventions`](#nk-project-conventions) | GitHub spec-kit, `writing-plans` | Có sẵn khuôn file tiếng Việt và cách làm nhóm |
 | [`nk-handoff`](#nk-handoff) | `handoff` | Bắt buộc có bằng chứng, ghi cả cách đã thử mà hỏng |
@@ -109,7 +112,7 @@ flowchart LR
 
 **Làm gì:** soát code rồi đưa lên.
 
-**Khác gì:** tách thành **hai lượt riêng**, một lượt tìm lỗi sai (`/code-review`) và một lượt tìm chỗ thừa (`/simplify`), sau đó rà bảo mật rồi mới push. `requesting-code-review` nhờ một reviewer độc lập xem chung một lượt. `finishing-a-development-branch` mạnh ở phần chọn merge, mở PR hay giữ nhánh.
+**Khác gì:** tách thành **hai lượt riêng**, một lượt tìm lỗi sai (`/code-review`) và một lượt tìm chỗ thừa (`/simplify`), sau đó rà bảo mật, xét sẵn sàng production rồi mới push. Bước xét production viết lại từ `production-audit` của Affaan Mustafa: bỏ phần chấm điểm, giữ các câu phải có bằng chứng. `requesting-code-review` nhờ một reviewer độc lập xem chung một lượt. `finishing-a-development-branch` mạnh ở phần chọn merge, mở PR hay giữ nhánh.
 
 **Tại sao viết riêng:** gộp "có đúng không" với "có gọn không" vào một lượt thì dễ bỏ sót một trong hai.
 
@@ -119,6 +122,44 @@ flowchart LR
 - Luôn hỏi bạn trước khi push.
 
 **Khi nào nên dùng của họ:** làm việc với nhiều nhánh, cần quyết định merge hay mở PR.
+
+## nk-security
+
+**Làm gì:** rà bảo mật cả hệ thống, chỉ đọc và báo cáo.
+
+**Viết lại từ:** [ba skill trong ECC](DANH-GIA.md#ecc) của Affaan Mustafa: `security-review`, `agent-security-hardening`, `mcp-dependency-review`.
+
+**Khác gì:** gộp ba skill thành một, chọn nhánh theo loại app. Bắt vẽ đường đi của dữ liệu không tin được trước khi tra checklist, và mỗi lỗi phải nói rõ ai khai thác được, bằng cách nào. Thêm nhánh hạ tầng (Docker, cổng mạng, script tự chạy) và lời cấm mở file `.env`.
+
+**Tại sao viết riêng:** tên `security-review` của ECC trùng với lệnh có sẵn của Claude Code, và bản gốc có nhiều mẫu riêng cho Next.js, Supabase, Solana.
+
+**Đã thử:** một lần trên một app hỏi đáp luật. Tìm ra một bộ lọc link bị lách được, đã xác nhận bằng cách chạy code thật.
+
+**Khi nào nên dùng của họ:** cần mẫu code cụ thể cho Next.js hoặc Supabase.
+
+## nk-test-plan
+
+**Làm gì:** trả lời "test gì, bằng cách nào", rồi giao bảng ca test.
+
+**Viết lại từ:** [bốn skill trong ECC](DANH-GIA.md#ecc): `ai-regression-testing`, `python-testing`, `e2e-testing`, `eval-harness`.
+
+**Khác gì:** bản gốc là bốn tài liệu tra cứu dài. Bản này là quy trình: viết điều không được xảy ra, soát test đang có, chọn loại test rẻ nhất, rồi mới liệt kê ca. Ở app có LLM, bản này đòi câu quan trọng đúng **cả 3 lần**; bản gốc chấp nhận đúng 1 trong 3 cho một số loại.
+
+**Đã thử:** một lần trên cùng app hỏi đáp luật. Lộ ra bộ kiểm số liệu bỏ sót cách viết "5 triệu đồng", "sáu tháng".
+
+**Khi nào nên dùng của họ:** cần mẫu code pytest hoặc Playwright có sẵn.
+
+## nk-memory
+
+**Làm gì:** quyết định nhớ gì, ghi vào đâu, khi nào nén context, và rút bài học sau lỗi.
+
+**Viết lại từ:** [hai skill trong ECC](DANH-GIA.md#ecc): `strategic-compact`, `growth-log`.
+
+**Khác gì:** thêm bảng "cần nhớ tới khi nào thì ghi vào file nào", và bắt tìm bài học cũ trước khi ghi bài học mới. Bỏ phần cài hook của bản gốc.
+
+**Hạn chế:** chưa thử trong dự án thật.
+
+**Khi nào nên dùng của họ:** muốn có hook tự nhắc nén context.
 
 ## nk-property-test
 

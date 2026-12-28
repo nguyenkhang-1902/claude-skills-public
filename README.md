@@ -4,17 +4,72 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Claude_Code-plugin-D97757" alt="Claude Code plugin">
-  <img src="https://img.shields.io/badge/skill_trong_repo-15-2F6F6B" alt="15 skill trong repo">
+  <img src="https://img.shields.io/badge/skill_trong_repo-18-2F6F6B" alt="18 skill trong repo">
   <img src="https://img.shields.io/badge/plugin_bên_thứ_ba-6-3B5B92" alt="6 plugin bên thứ ba">
   <img src="https://img.shields.io/badge/license-MIT-555" alt="MIT">
 </p>
 
 > [!IMPORTANT]
-> **Đây là repo tổng hợp skill, kèm một số skill cá nhân của Nguyễn Khang.** Phần lớn ý tưởng và nhiều plugin là công sức của các tác giả khác. Tên tác giả được ghi ở **từng skill** bên dưới và trong [ATTRIBUTIONS.md](ATTRIBUTIONS.md).
+> **Skill có tên `nk-...` là do Nguyễn Khang tự viết lại bằng tiếng Việt.** Nhiều skill dựa trên ý tưởng của tác giả khác, và mỗi dòng trong bảng bên dưới đều ghi **skill gốc, tác giả và link**. Skill của người khác thì repo này chỉ trỏ tới repo gốc, không chép lại. Xem đủ ở [ATTRIBUTIONS.md](ATTRIBUTIONS.md).
 
 *A curated Claude Code plugin marketplace, plus some personal skills by Nguyễn Khang. Every skill credits its author. The skills are written in Vietnamese.*
 
+## 🔍 Kiểm tra trước khi cài
+
+> [!WARNING]
+> **Skill là lời dặn mà Claude sẽ làm theo trên máy bạn, plugin còn có thể kèm lệnh tự chạy.** Hãy kiểm tra trước khi cài, kể cả với repo này.
+
+1. **Đọc `SKILL.md`** của skill định cài. File chỉ là chữ, đọc vài phút là xong.
+2. **Tìm thứ tự chạy:** folder `hooks/`, `scripts/`, file `.mcp.json`. Skill trong repo này không có hook; `nk-project-conventions` có 2 file Python nhỏ, chỉ chạy khi được gọi.
+3. **Nhờ Claude soi giúp** trước khi cài, chỉ đọc chứ không chạy:
+
+```text
+Đọc folder <đường dẫn>, chỉ đọc, không chạy gì. Skill này bảo Claude làm gì, có ghi file, gửi dữ liệu ra ngoài hay xin quyền thừa không?
+```
+
+4. **Thử ở một dự án nháp** trước, ưng rồi mới dùng cho dự án thật.
+
 ## 🚀 Cài đặt
+
+| Bạn muốn | Chọn cách |
+|---|---|
+| Thử một skill xem hợp không | **Cách 1: skill lẻ** |
+| Thử cả bộ mà chưa cài gì | **Cách 2: nạp cho một phiên** |
+| Dùng lâu dài | **Cách 3: plugin** |
+
+### Cách 1: thử một skill lẻ
+
+Tải repo về một chỗ:
+
+```text
+git clone --depth 1 https://github.com/nguyenkhang-1902/claude-skills-public
+```
+
+Mở terminal ở **dự án nháp** rồi chép đúng một folder. Ví dụ với `nk-security`:
+
+```powershell
+# Windows (PowerShell)
+New-Item -ItemType Directory -Force .claude\skills
+Copy-Item -Recurse <nơi-tải>\claude-skills-public\plugins\nk-skills\skills\nk-security .claude\skills\
+```
+
+```bash
+# macOS, Linux
+mkdir -p .claude/skills
+cp -r <nơi-tải>/claude-skills-public/plugins/nk-skills/skills/nk-security .claude/skills/
+```
+
+Mở phiên Claude Code mới trong dự án đó và gõ `/nk-security`. Không ưng thì xóa folder vừa chép. Skill nào chạy một mình được thì cột **Cài lẻ** ghi ✅.
+
+### Cách 2: nạp cả bộ cho một phiên
+
+```text
+claude --plugin-dir <nơi-tải>/claude-skills-public/plugins/nk-skills
+```
+
+Đóng phiên là hết, không để lại gì. Cách này không tự kèm superpowers, nên `nk-feature` và `nk-fix` sẽ thiếu vài bước.
+
+### Cách 3: cài cả bộ bằng plugin
 
 Mở Claude Code và gõ lần lượt:
 
@@ -32,10 +87,46 @@ Khởi động lại Claude Code rồi cứ mô tả việc bằng lời thườ
 /nk-skills:using-this-collection
 ```
 
+Đã thử skill lẻ rồi thì xóa bản lẻ trước khi cài plugin, để không có hai bản cùng tên.
+
 > [!NOTE]
 > `nk-skills` cài kèm plugin [superpowers](https://github.com/obra/superpowers) của Jesse Vincent, vì `nk-feature` và `nk-fix` dùng skill của nó. Superpowers có một hook chạy lúc mở phiên. Nếu bạn đã cài superpowers từ nguồn khác, hãy giữ một bản để tránh trùng.
 
+## 🧠 Toàn cảnh
+
+```mermaid
+mindmap
+  root((Bộ skill))
+    Bắt đầu
+      using-this-collection
+      nk-think
+      nk-project-conventions
+    Làm
+      nk-feature
+      nk-fix
+    Test
+      nk-test-plan
+      nk-property-test
+    Bảo mật và phát hành
+      nk-security
+      nk-review-ship
+      git-sync-helper
+    Ghi nhớ
+      nk-memory
+      nk-handoff
+      nk-recap
+    Chất lượng nk-quality
+      doubt-driven
+      constraint-driven
+      source-driven
+      observability
+    Khác
+      nk-sheet-chitieu
+```
+
 ## 🧭 Dùng thế nào
+
+> 🆕 **Đang bắt đầu một dự án?** Làm theo [hướng dẫn 9 bước](DU-AN-MOI.md): mỗi bước gõ lệnh gì, và khi nào được đi tiếp.
 
 ```mermaid
 flowchart LR
@@ -44,9 +135,13 @@ flowchart LR
     B -->|"Tính năng mới"| F["nk-feature"]
     B -->|"Có lỗi"| X["nk-fix"]
     B -->|"Code xong"| R["nk-review-ship"]
+    B -->|"Lo bảo mật"| S["nk-security"]
+    B -->|"Test gì đây"| Q["nk-test-plan"]
     T --> F
     F --> R
     X --> R
+    Q --> F
+    S --> X
 ```
 
 | Bạn nói | Skill sẽ chạy |
@@ -55,6 +150,9 @@ flowchart LR
 | "Thêm tính năng xuất báo cáo" | `nk-feature` |
 | "Trang này bị lỗi" | `nk-fix` |
 | "Code xong rồi, soát lại giúp" | `nk-review-ship` |
+| "App này có an toàn không?" | `nk-security` |
+| "Test thế này đủ chưa?" | `nk-test-plan` |
+| "Context sắp đầy", "ghi lại bài học này" | `nk-memory` |
 | "Tôi không biết dùng skill nào" | `using-this-collection` |
 
 **Tránh skill chạy chồng lên nhau:** mỗi việc chỉ có một skill cầm lái, và phải chốt thiết kế xong mới viết code. Luật này nằm trong `using-this-collection`. Đây là lời dặn cho Claude chứ không phải khóa kỹ thuật, nên hãy chỉ cài những plugin bạn thật sự dùng.
@@ -65,19 +163,24 @@ flowchart LR
 
 > 📘 **Khác gì với skill của tác giả khác, vì sao viết riêng, dùng thế nào?** Đọc [báo cáo chi tiết](BAO-CAO.md).
 
-| Skill | Dùng để | Tác giả |
-|---|---|---|
-| [`using-this-collection`](plugins/nk-skills/skills/using-this-collection/SKILL.md) | Bản đồ chọn skill và luật tránh chạy chồng | Nguyễn Khang |
-| [`nk-think`](plugins/nk-skills/skills/nk-think/SKILL.md) | Suy luận, chốt thiết kế trước khi code | Nguyễn Khang · ý tưởng từ [Jesse Vincent](https://github.com/obra/superpowers), [Matt Pocock](https://github.com/mattpocock/skills), [mankidev](https://github.com/mankidev/antialgorithm) |
-| [`nk-feature`](plugins/nk-skills/skills/nk-feature/SKILL.md) | Làm tính năng mới từ ý tưởng tới commit | Nguyễn Khang · thang 7 bậc từ [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) |
-| [`nk-fix`](plugins/nk-skills/skills/nk-fix/SKILL.md) | Sửa bug: tái hiện, tìm căn nguyên, viết test, sửa | Nguyễn Khang · cách xử lý bug chập chờn từ [Matt Pocock](https://github.com/mattpocock/skills) |
-| [`nk-review-ship`](plugins/nk-skills/skills/nk-review-ship/SKILL.md) | Soát code, rà bảo mật rồi phát hành | Nguyễn Khang |
-| [`nk-property-test`](plugins/nk-skills/skills/nk-property-test/SKILL.md) | Test theo hợp đồng cho Python, TypeScript, Java | Nguyễn Khang · cảm hứng từ [Anthropic Rattle](https://github.com/anthropics/rattle) |
-| [`nk-project-conventions`](plugins/nk-skills/skills/nk-project-conventions/SKILL.md) | Khung spec, plan, tasks và quy ước dự án | Nguyễn Khang · trình tự theo [GitHub spec-kit](https://github.com/github/spec-kit), cách báo cáo subagent theo [Jesse Vincent](https://github.com/obra/superpowers) |
-| [`git-sync-helper`](plugins/nk-skills/skills/git-sync-helper/SKILL.md) | Pull, commit, push an toàn, không force push | Nguyễn Khang |
-| [`nk-handoff`](plugins/nk-skills/skills/nk-handoff/SKILL.md) | Bàn giao việc dở sang phiên khác | Nguyễn Khang |
-| [`nk-recap`](plugins/nk-skills/skills/nk-recap/SKILL.md) | Tóm tắt cả phiên trong một dòng | Nguyễn Khang |
-| [`nk-sheet-chitieu`](plugins/nk-skills/skills/nk-sheet-chitieu/SKILL.md) | Dựng Google Sheet quản lý chi tiêu | Nguyễn Khang |
+> ✍️ Mọi skill trong bảng do **Nguyễn Khang tự viết lại**. Cột "Skill gốc và nguồn" ghi ý tưởng lấy từ đâu; hãy ghé và gắn sao cho tác giả gốc nếu thấy có ích.
+
+| Skill | Dùng để | Người viết | Skill gốc và nguồn | Cài lẻ |
+|---|---|---|---|---|
+| [`using-this-collection`](plugins/nk-skills/skills/using-this-collection/SKILL.md) | Bản đồ chọn skill và luật tránh chạy chồng | Nguyễn Khang | Tự viết từ đầu | Cần cả bộ |
+| [`nk-think`](plugins/nk-skills/skills/nk-think/SKILL.md) | Suy luận, chốt thiết kế trước khi code | Nguyễn Khang | [brainstorming](https://github.com/obra/superpowers/tree/main/skills/brainstorming) của Jesse Vincent, [grilling](https://github.com/mattpocock/skills) của Matt Pocock, [antialgorithm](https://github.com/mankidev/antialgorithm) của mankidev | ✅ |
+| [`nk-project-conventions`](plugins/nk-skills/skills/nk-project-conventions/SKILL.md) | Khung spec, plan, tasks và quy ước cho dự án mới | Nguyễn Khang | Trình tự của [spec-kit](https://github.com/github/spec-kit) (GitHub), cách báo cáo của [subagent-driven-development](https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development) (Jesse Vincent) | ✅ |
+| [`nk-feature`](plugins/nk-skills/skills/nk-feature/SKILL.md) | Làm tính năng mới từ ý tưởng tới commit | Nguyễn Khang | Thang 7 bậc của [ponytail](https://github.com/DietrichGebert/ponytail) (DietrichGebert); phần nối chuỗi tự viết | Cần cả bộ |
+| [`nk-fix`](plugins/nk-skills/skills/nk-fix/SKILL.md) | Sửa bug: tái hiện, tìm căn nguyên, viết test, sửa | Nguyễn Khang | Cách xử lý bug chập chờn của [diagnosing-bugs](https://github.com/mattpocock/skills) (Matt Pocock); phần nối chuỗi tự viết | Cần cả bộ |
+| [`nk-review-ship`](plugins/nk-skills/skills/nk-review-ship/SKILL.md) | Soát code, rà bảo mật, xét sẵn sàng production rồi phát hành | Nguyễn Khang | Bước soát production từ [production-audit](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/production-audit/SKILL.md) của Affaan Mustafa; phần còn lại tự viết | Nên cài cả bộ |
+| [`nk-security`](plugins/nk-skills/skills/nk-security/SKILL.md) | Rà bảo mật web, API, app có LLM, MCP và plugin lạ | Nguyễn Khang | [security-review](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/security-review/SKILL.md), [agent-security-hardening](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/agent-security-hardening/SKILL.md), [mcp-dependency-review](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/mcp-dependency-review/SKILL.md) của Affaan Mustafa | ✅ |
+| [`nk-test-plan`](plugins/nk-skills/skills/nk-test-plan/SKILL.md) | Chọn loại test, liệt kê ca cần test, kể cả app có LLM | Nguyễn Khang | [ai-regression-testing](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/ai-regression-testing/SKILL.md), [python-testing](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/python-testing/SKILL.md), [e2e-testing](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/e2e-testing/SKILL.md), [eval-harness](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/eval-harness/SKILL.md) của Affaan Mustafa | ✅ |
+| [`nk-memory`](plugins/nk-skills/skills/nk-memory/SKILL.md) | Nhớ gì, ghi vào đâu, khi nào nén context, rút bài học | Nguyễn Khang | [strategic-compact](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/strategic-compact/SKILL.md), [growth-log](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/growth-log/SKILL.md) của Affaan Mustafa | ✅ |
+| [`nk-property-test`](plugins/nk-skills/skills/nk-property-test/SKILL.md) | Test theo hợp đồng cho Python, TypeScript, Java | Nguyễn Khang | Cảm hứng từ [rattle](https://github.com/anthropics/rattle) của Anthropic | ✅ |
+| [`git-sync-helper`](plugins/nk-skills/skills/git-sync-helper/SKILL.md) | Pull, commit, push an toàn, không force push | Nguyễn Khang | Tự viết từ đầu | ✅ |
+| [`nk-handoff`](plugins/nk-skills/skills/nk-handoff/SKILL.md) | Bàn giao việc dở sang phiên khác | Nguyễn Khang | Tự viết từ đầu | ✅ |
+| [`nk-recap`](plugins/nk-skills/skills/nk-recap/SKILL.md) | Tóm tắt cả phiên trong một dòng | Nguyễn Khang | Tự viết từ đầu | ✅ |
+| [`nk-sheet-chitieu`](plugins/nk-skills/skills/nk-sheet-chitieu/SKILL.md) | Dựng Google Sheet quản lý chi tiêu | Nguyễn Khang | Tự viết; ý tưởng bố cục lấy từ [các repo mã nguồn mở này](plugins/nk-skills/skills/nk-sheet-chitieu/references/repo-ideas.md) | ✅ |
 
 ### `nk-quality`: nâng chất lượng
 
@@ -85,12 +188,14 @@ flowchart LR
 /plugin install nk-quality@nguyenkhang
 ```
 
-| Skill | Dùng để | Tác giả |
-|---|---|---|
-| [`doubt-driven-development`](plugins/nk-quality/skills/doubt-driven-development/SKILL.md) | Cho một reviewer độc lập phản biện quyết định khó | [Addy Osmani](https://github.com/addyosmani/agent-skills) · chắt lọc bởi Nguyễn Khang |
-| [`constraint-driven-development`](plugins/nk-quality/skills/constraint-driven-development/SKILL.md) | Chốt ngưỡng chất lượng, bắt việc hạ chuẩn âm thầm | [Addy Osmani](https://github.com/addyosmani/agent-skills) · chắt lọc bởi Nguyễn Khang |
-| [`source-driven-development`](plugins/nk-quality/skills/source-driven-development/SKILL.md) | Viết code theo tài liệu chính thức, có trích nguồn | [Addy Osmani](https://github.com/addyosmani/agent-skills) · chắt lọc bởi Nguyễn Khang |
-| [`observability-and-instrumentation`](plugins/nk-quality/skills/observability-and-instrumentation/SKILL.md) | Log, metric, tracing và cảnh báo cho production | [Addy Osmani](https://github.com/addyosmani/agent-skills) · chắt lọc bởi Nguyễn Khang |
+> ✍️ Bản gốc của **Addy Osmani**, Nguyễn Khang chắt lọc và viết lại bằng tiếng Việt.
+
+| Skill | Dùng để | Người viết | Skill gốc và nguồn | Cài lẻ |
+|---|---|---|---|---|
+| [`doubt-driven-development`](plugins/nk-quality/skills/doubt-driven-development/SKILL.md) | Cho một reviewer độc lập phản biện quyết định khó | Nguyễn Khang (chắt lọc) | [doubt-driven-development](https://github.com/addyosmani/agent-skills) của Addy Osmani | ✅ |
+| [`constraint-driven-development`](plugins/nk-quality/skills/constraint-driven-development/SKILL.md) | Chốt ngưỡng chất lượng, bắt việc hạ chuẩn âm thầm | Nguyễn Khang (chắt lọc) | [constraint-driven-development](https://github.com/addyosmani/agent-skills) của Addy Osmani | ✅ |
+| [`source-driven-development`](plugins/nk-quality/skills/source-driven-development/SKILL.md) | Viết code theo tài liệu chính thức, có trích nguồn | Nguyễn Khang (chắt lọc) | [source-driven-development](https://github.com/addyosmani/agent-skills) của Addy Osmani | ✅ |
+| [`observability-and-instrumentation`](plugins/nk-quality/skills/observability-and-instrumentation/SKILL.md) | Log, metric, tracing và cảnh báo cho production | Nguyễn Khang (chắt lọc) | [observability-and-instrumentation](https://github.com/addyosmani/agent-skills) của Addy Osmani | ✅ |
 
 ### Plugin của tác giả khác
 
@@ -101,6 +206,8 @@ Repo này không chép lại code của họ. Mỗi mục trỏ thẳng tới re
 ```text
 /plugin install <tên-plugin>@nguyenkhang
 ```
+
+**Vẫn nên [kiểm tra trước khi cài](#-kiểm-tra-trước-khi-cài):** nhận xét ở đây là của một người, tại một phiên bản.
 
 | Plugin | Dùng để | Tác giả | License | Nên tải? |
 |---|---|---|---|---|
@@ -124,6 +231,7 @@ Cài theo hướng dẫn của từng tác giả:
 | [playwright-cli](https://github.com/microsoft/playwright-cli) | Điều khiển trình duyệt bằng lệnh | **Microsoft** | ✅ |
 | [rattle](https://github.com/anthropics/rattle) | Ngôn ngữ giống Rust, bắt buộc chứng minh code đúng với hợp đồng đã ghi. **Đã có `nk-property-test` tương tự** cho Python, TypeScript, Java | **Anthropic** | [⏸️](DANH-GIA.md#rattle-và-antt) |
 | [good-readme](https://github.com/adewale/good-readme) | Viết và soát README | **adewale** | ✅ |
+| [ECC](https://github.com/affaan-m/ECC) | Kho hơn 300 skill. `nk-security`, `nk-test-plan`, `nk-memory` viết lại từ đây | **Affaan Mustafa** | [🟡 Lấy lẻ](DANH-GIA.md#ecc) |
 | [git-guardrails-claude-code](https://github.com/mattpocock/skills/tree/main/skills/misc/git-guardrails-claude-code) | Chặn lệnh git nguy hiểm bằng hook | **Matt Pocock** | ✅ |
 | [file-organizer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer) | Dọn dẹp, sắp xếp file | **ComposioHQ** | 🟡 |
 | [prompt-engineering](https://github.com/NeoLabHQ/context-engineering-kit) | Viết prompt, command, skill | **NeoLabHQ** | 🟡 |
@@ -156,12 +264,11 @@ Cài theo hướng dẫn của từng tác giả:
 
 | Trạng thái | Việc |
 |---|---|
-| ✅ | Chia skill thành plugin nhỏ, ghi tác giả từng skill |
-| ✅ | Bản đồ chọn skill và luật tránh chạy chồng |
-| ✅ | Mẫu góp ý và đề xuất skill |
-| ✅ | Đánh giá từng skill của tác giả khác |
-| 💡 | Ví dụ trước và sau cho từng skill |
-| 💡 | Bản tiếng Anh |
+| ✅ | Plugin nhỏ, thử lẻ được từng skill, ghi rõ skill gốc |
+| ✅ | Bảo mật, kế hoạch test, ghi nhớ context |
+| ✅ | [Hướng dẫn bắt đầu dự án mới](DU-AN-MOI.md) |
+| 💡 | Đo xem Claude có chọn đúng skill không |
+| 💡 | Ví dụ trước và sau, bản tiếng Anh |
 
 Chi tiết ở [ROADMAP.md](ROADMAP.md).
 

@@ -31,7 +31,7 @@ Làm lần lượt từng task theo plan, không nhảy cóc. Ưu tiên đơn v�
 > Làm ở đây vì test phải chạy trên **code cuối cùng**. Làm gọn sau khi test xong thì phải test lại.
 
 ## Bước 5 — Test (trên code đã gọn)
-→ Thiết kế ca test: **`pict-test-designer`** nếu đã cài (pairwise cho input nhiều biến), chưa cài thì tự liệt kê ca biên. Rồi **chạy test thật** (test pass hoặc chạy app xác nhận — theo Definition of Done). Không báo done khi chưa chạy.
+→ Chọn loại test và liệt kê ca: **`nk-test-plan`** (nó tự chỉ sang `pict-test-designer` khi input nhiều biến). Rồi **chạy test thật** (test pass hoặc chạy app xác nhận — theo Definition of Done). Không báo done khi chưa chạy.
 
 ## Bước 6 — Review đúng-sai (RIÊNG BIỆT, sau test)
 **`/code-review`** — trục **đúng-sai** (correctness, bug, edge case, bảo mật) trên code đã gọn và đã có test.

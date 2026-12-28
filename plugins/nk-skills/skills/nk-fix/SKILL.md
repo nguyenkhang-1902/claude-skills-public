@@ -26,6 +26,7 @@ metadata:
 → **`/code-review`**: soi fix có gây hồi quy / bỏ sót edge case không. (Fix nhỏ vẫn nên soi — bug thường ẩn ở rìa.)
 
 ## Bước 4 — Commit & Push
+→ Mất công mới tìm ra nguyên nhân → **`nk-memory`** (Phần 3) để ghi 1 dòng bài học.
 → **`git-sync-helper`**: commit (`fix: ...` — Conventional Commits) → rebase → **hỏi trước khi push**.
 
 ## Tóm tắt chuỗi
