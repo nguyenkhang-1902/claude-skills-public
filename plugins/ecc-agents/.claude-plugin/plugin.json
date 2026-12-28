@@ -1,0 +1,11 @@
+{
+  "name": "ecc-agents",
+  "description": "2 agent soát code của Affaan Mustafa (ECC), chép nguyên văn: soát RAG và tìm lỗi bị nuốt im lặng.",
+  "author": {
+    "name": "Affaan Mustafa",
+    "url": "https://github.com/affaan-m/ECC"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/nguyenkhang-1902/claude-skills-public",
+  "repository": "https://github.com/nguyenkhang-1902/claude-skills-public"
+}

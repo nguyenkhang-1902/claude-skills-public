@@ -14,7 +14,7 @@ timeline
 
 | Mảng | Việc |
 |---|---|
-| Đóng gói | Hai plugin `nk-skills`, `nk-quality`. Từng skill nằm trong một folder riêng, thử lẻ được |
+| Đóng gói | Hai plugin `nk-skills`, `nk-quality`, và `ecc-agents` chứa 2 agent của Affaan Mustafa. Từng skill nằm trong một folder riêng, thử lẻ được |
 | Nguồn gốc | Mỗi skill ghi người viết, skill gốc và link. Plugin của người khác trỏ tới repo gốc, ghim phiên bản |
 | Chọn skill | [`using-this-collection`](plugins/nk-skills/skills/using-this-collection/SKILL.md) và luật tránh chạy chồng |
 | Bảo mật, test, ghi nhớ | `nk-security`, `nk-test-plan`, `nk-memory`; thêm bước xét sẵn sàng production vào `nk-review-ship` |

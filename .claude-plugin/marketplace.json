@@ -29,6 +29,17 @@
       "description": "4 skill nâng chất lượng, chắt lọc từ addyosmani/agent-skills."
     },
     {
+      "name": "ecc-agents",
+      "source": "./plugins/ecc-agents",
+      "license": "MIT",
+      "category": "third-party",
+      "author": {
+        "name": "Affaan Mustafa",
+        "url": "https://github.com/affaan-m/ECC"
+      },
+      "description": "2 agent soát code của Affaan Mustafa (ECC), chép nguyên văn: soát RAG và tìm lỗi bị nuốt im lặng."
+    },
+    {
       "name": "superpowers",
       "source": {
         "source": "github",

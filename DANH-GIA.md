@@ -264,6 +264,8 @@ Bốn skill này đã nằm trong plugin `nk-quality`. [Bản gốc](https://git
 | [prisma-patterns](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/prisma-patterns/SKILL.md) | Dùng Prisma |
 | [fastapi-patterns](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/fastapi-patterns/SKILL.md), [docker-patterns](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/docker-patterns/SKILL.md) | Viết FastAPI, Docker |
 
+**Hai agent đã có sẵn trong repo này:** `rag-pipeline-reviewer` và `silent-failure-hunter`, chép nguyên văn vào plugin `ecc-agents`. Xem [cách cài và dùng](README.md#ecc-agents-hai-agent-soát-code).
+
 **Ngoài skill, ECC còn bốn phần**
 
 Nhìn như một công ty: skill là *sách hướng dẫn*, rules là *nội quy treo tường*, hook là *cổng bảo vệ*, MCP là *đường dây ra ngoài*. **Harness là cả bộ máy** bao quanh model, gồm bốn thứ đó cộng với vòng lặp, bộ chấm và trí nhớ.

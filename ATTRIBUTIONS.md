@@ -34,6 +34,15 @@ Skill `nk-...` do **Nguyễn Khang tự viết lại**. Cột "Skill gốc và n
 | [`source-driven-development`](plugins/nk-quality/skills/source-driven-development/SKILL.md) | Viết code theo tài liệu chính thức, có trích nguồn | Nguyễn Khang (chắt lọc) | [source-driven-development](https://github.com/addyosmani/agent-skills) của Addy Osmani | ✅ |
 | [`observability-and-instrumentation`](plugins/nk-quality/skills/observability-and-instrumentation/SKILL.md) | Log, metric, tracing và cảnh báo cho production | Nguyễn Khang (chắt lọc) | [observability-and-instrumentation](https://github.com/addyosmani/agent-skills) của Addy Osmani | ✅ |
 
+## Agent chép nguyên văn
+
+Hai agent trong plugin `ecc-agents` là của **Affaan Mustafa**, không chỉnh sửa gì, kèm [license MIT](plugins/ecc-agents/LICENSE).
+
+| Agent | Dùng để | Tác giả | Bản gốc |
+|---|---|---|---|
+| [`rag-pipeline-reviewer`](plugins/ecc-agents/agents/rag-pipeline-reviewer.md) | Soát hệ thống RAG: chia đoạn, tìm kiếm, rerank, trích dẫn, bộ đánh giá | **Affaan Mustafa** | [ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/rag-pipeline-reviewer.md) |
+| [`silent-failure-hunter`](plugins/ecc-agents/agents/silent-failure-hunter.md) | Tìm lỗi bị nuốt im lặng, giá trị mặc định che lỗi thật | **Affaan Mustafa** | [ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/silent-failure-hunter.md) |
+
 ## Plugin trỏ tới repo gốc
 
 Không có file nào của các plugin này nằm trong repo.
@@ -47,12 +56,12 @@ Không có file nào của các plugin này nằm trong repo.
 | [`caveman`](https://github.com/JuliusBrussee/caveman) | Chế độ trả lời cực ngắn, tự bật sau khi cài | **Julius Brussee** | Apache-2.0 | [⏸️ Chưa cần](DANH-GIA.md#caveman) |
 | [`pict-test-designer`](https://github.com/omkamal/pypict-claude-skill) | Thiết kế test case theo cặp (pairwise) | **omkamal** | MIT | [🟡 Tùy nhu cầu](DANH-GIA.md#pict-test-designer) |
 
-## License của các nguồn được chắt lọc
+## License của các nguồn
 
 | Nguồn | Tác giả | Dùng trong |
 |---|---|---|
 | [agent-skills](THIRD_PARTY_LICENSES/addyosmani-agent-skills.txt) | Addy Osmani | cả 4 skill của `nk-quality` |
-| [ECC](THIRD_PARTY_LICENSES/ecc.txt) | Affaan Mustafa | `nk-security`, `nk-test-plan`, `nk-memory`, `nk-review-ship` |
+| [ECC](THIRD_PARTY_LICENSES/ecc.txt) | Affaan Mustafa | `nk-security`, `nk-test-plan`, `nk-memory`, `nk-review-ship`; 2 agent của `ecc-agents` (chép nguyên văn) |
 | [ponytail](THIRD_PARTY_LICENSES/ponytail.txt) | DietrichGebert | `nk-feature` |
 | [superpowers](THIRD_PARTY_LICENSES/superpowers.txt) | Jesse Vincent | `nk-think`, `nk-project-conventions` |
 | [mattpocock/skills](THIRD_PARTY_LICENSES/mattpocock-skills.txt) | Matt Pocock | `nk-think`, `nk-fix` |

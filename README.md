@@ -10,7 +10,7 @@
 </p>
 
 > [!IMPORTANT]
-> **Skill có tên `nk-...` là do Nguyễn Khang tự viết lại bằng tiếng Việt.** Nhiều skill dựa trên ý tưởng của tác giả khác, và mỗi dòng trong bảng bên dưới đều ghi **skill gốc, tác giả và link**. Skill của người khác thì repo này chỉ trỏ tới repo gốc, không chép lại. Xem đủ ở [ATTRIBUTIONS.md](ATTRIBUTIONS.md).
+> **Skill có tên `nk-...` là do Nguyễn Khang tự viết lại bằng tiếng Việt.** Nhiều skill dựa trên ý tưởng của tác giả khác, và mỗi dòng trong bảng bên dưới đều ghi **skill gốc, tác giả và link**. Skill của người khác thì repo này chỉ trỏ tới repo gốc, không chép lại. Ngoại lệ duy nhất là [2 agent của Affaan Mustafa](#ecc-agents-hai-agent-soát-code), chép nguyên văn kèm license. Xem đủ ở [ATTRIBUTIONS.md](ATTRIBUTIONS.md).
 
 *A curated Claude Code plugin marketplace, plus some personal skills by Nguyễn Khang. Every skill credits its author. The skills are written in Vietnamese.*
 
@@ -197,11 +197,82 @@ flowchart LR
 | [`source-driven-development`](plugins/nk-quality/skills/source-driven-development/SKILL.md) | Viết code theo tài liệu chính thức, có trích nguồn | Nguyễn Khang (chắt lọc) | [source-driven-development](https://github.com/addyosmani/agent-skills) của Addy Osmani | ✅ |
 | [`observability-and-instrumentation`](plugins/nk-quality/skills/observability-and-instrumentation/SKILL.md) | Log, metric, tracing và cảnh báo cho production | Nguyễn Khang (chắt lọc) | [observability-and-instrumentation](https://github.com/addyosmani/agent-skills) của Addy Osmani | ✅ |
 
+### `ecc-agents`: hai agent soát code
+
+> 📦 **Của Affaan Mustafa, không phải do Nguyễn Khang viết.** Chép nguyên văn từ [ECC](https://github.com/affaan-m/ECC), license [MIT](plugins/ecc-agents/LICENSE). Tách thành plugin riêng để ai cần mới cài.
+
+**Agent khác gì skill?** Skill như *cuốn sổ hướng dẫn* mà Claude mở ra làm theo. Agent như *một người soát được mời riêng*: đọc code trong khung nhớ riêng rồi chỉ gửi báo cáo về, nên không làm đầy cuộc trò chuyện chính.
+
+| Agent | Dùng để | Tác giả | Bản gốc |
+|---|---|---|---|
+| [`rag-pipeline-reviewer`](plugins/ecc-agents/agents/rag-pipeline-reviewer.md) | Soát hệ thống RAG: chia đoạn, tìm kiếm, rerank, trích dẫn, bộ đánh giá | **Affaan Mustafa** | [ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/rag-pipeline-reviewer.md) |
+| [`silent-failure-hunter`](plugins/ecc-agents/agents/silent-failure-hunter.md) | Tìm lỗi bị nuốt im lặng, giá trị mặc định che lỗi thật | **Affaan Mustafa** | [ECC](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/agents/silent-failure-hunter.md) |
+
+#### Cài
+
+**Bước 1. Đọc trước.** Mở hai file ở bảng trên, mỗi file chỉ là một trang chữ.
+
+**Bước 2. Chọn một trong hai cách**, đừng dùng cả hai để khỏi có hai bản trùng.
+
+*Cách A, cài bằng plugin.* Mở Claude Code và gõ lần lượt:
+
+```text
+/plugin marketplace add nguyenkhang-1902/claude-skills-public
+```
+
+```text
+/plugin install ecc-agents@nguyenkhang
+```
+
+*Cách B, chép một agent lẻ.* Tải repo như ở [Cách 1](#cách-1-thử-một-skill-lẻ), mở terminal ở dự án của bạn rồi chép đúng một file:
+
+```powershell
+# Windows (PowerShell)
+New-Item -ItemType Directory -Force .claude\agents
+Copy-Item <nơi-tải>\claude-skills-public\plugins\ecc-agents\agents\silent-failure-hunter.md .claude\agents\
+```
+
+```bash
+# macOS, Linux
+mkdir -p .claude/agents
+cp <nơi-tải>/claude-skills-public/plugins/ecc-agents/agents/silent-failure-hunter.md .claude/agents/
+```
+
+Muốn dùng cho mọi dự án thì chép vào `~/.claude/agents/` thay cho `.claude/agents/`.
+
+**Bước 3. Mở phiên Claude Code mới**, gõ `@` và tìm tên agent. Thấy tên là đã cài xong. Cài bằng plugin thì tên có thêm tiền tố, ví dụ `ecc-agents:silent-failure-hunter`.
+
+#### Dùng
+
+Cứ nói bằng lời thường, nêu **tên agent**, **chỗ cần soát** và câu **"chỉ đọc"**:
+
+```text
+Dùng agent silent-failure-hunter soát thư mục src/api. Chỉ đọc, không sửa gì.
+```
+
+```text
+Dùng agent rag-pipeline-reviewer soát phần tìm kiếm và trích dẫn của dự án này. Chỉ đọc, không sửa gì.
+```
+
+| Agent | Gọi khi | Bạn nhận về |
+|---|---|---|
+| `silent-failure-hunter` | App "chạy bình thường" mà kết quả sai hoặc trống, log không có gì | Danh sách lỗi: vị trí, mức nặng nhẹ, hậu quả, cách sửa |
+| `rag-pipeline-reviewer` | Vừa sửa RAG, hoặc bot trả lời sai, thiếu dẫn chứng | Kết luận duyệt, duyệt có điều kiện hoặc chặn, kèm 1 đến 3 lỗi chính |
+
+Hai agent này gọi bằng `@` hoặc lời thường, **không** gọi bằng `/` như skill.
+
+> [!WARNING]
+> - **Vẫn chạy được lệnh.** Cả hai không có công cụ sửa file, nhưng có Bash, mà lệnh Bash thì sửa được file. `silent-failure-hunter` không có câu dặn "chỉ đọc" nào bên trong, nên bạn hãy tự thêm.
+> - **Kiểm lại trước khi sửa.** Báo cáo của agent là gợi ý, có thể báo nhầm. Mở đúng dòng code nó nêu rồi mới quyết định.
+> - **Nhắc tới agent chưa cài.** `rag-pipeline-reviewer` có thể bảo chuyển việc cho agent khác của ECC như `security-reviewer`. Repo này không kèm các agent đó; phần bảo mật có thể dùng `nk-security`.
+
+**Gỡ:** cài bằng plugin thì gõ `/plugin uninstall ecc-agents@nguyenkhang`, chép tay thì xóa file vừa chép.
+
 ### Plugin của tác giả khác
 
 > 🔎 **Có nên tải không?** Xem [đánh giá từng skill](DANH-GIA.md): dùng để làm gì, hợp với ai, lưu ý gì trước khi cài.
 
-Repo này không chép lại code của họ. Mỗi mục trỏ thẳng tới repo gốc, ghim ở một commit cố định. Cần cái nào thì cài cái đó:
+Repo này không chép lại code của các plugin dưới đây. Mỗi mục trỏ thẳng tới repo gốc, ghim ở một commit cố định. Cần cái nào thì cài cái đó:
 
 ```text
 /plugin install <tên-plugin>@nguyenkhang
@@ -274,4 +345,4 @@ Chi tiết ở [ROADMAP.md](ROADMAP.md).
 
 ## 📄 License
 
-Skill của Nguyễn Khang dùng [MIT](LICENSE). Plugin bên thứ ba giữ license của tác giả gốc.
+Skill của Nguyễn Khang dùng [MIT](LICENSE). `ecc-agents` là của Affaan Mustafa, [MIT](plugins/ecc-agents/LICENSE). Plugin bên thứ ba giữ license của tác giả gốc.
