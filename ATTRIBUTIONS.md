@@ -49,6 +49,6 @@ Không có file nào của các plugin này nằm trong repo.
 | [agent-skills](THIRD_PARTY_LICENSES/addyosmani-agent-skills.txt) | Addy Osmani | cả 4 skill của `nk-quality` |
 | [ponytail](THIRD_PARTY_LICENSES/ponytail.txt) | DietrichGebert | `nk-feature` |
 | [superpowers](THIRD_PARTY_LICENSES/superpowers.txt) | Jesse Vincent | `nk-think`, `nk-project-conventions` |
-| [mattpocock/skills](THIRD_PARTY_LICENSES/mattpocock-skills.txt) | Matt Pocock | `nk-think` |
+| [mattpocock/skills](THIRD_PARTY_LICENSES/mattpocock-skills.txt) | Matt Pocock | `nk-think`, `nk-fix` |
 | [antialgorithm](THIRD_PARTY_LICENSES/antialgorithm.txt) | mankidev | `nk-think` |
 | [spec-kit](THIRD_PARTY_LICENSES/spec-kit.txt) | GitHub | `nk-project-conventions` |
