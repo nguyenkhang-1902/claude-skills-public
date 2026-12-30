@@ -285,40 +285,89 @@ Phần này là nhận xét sau khi đọc, chưa chạy thử từng hook hay t
 
 **[fursonek/smooth](https://github.com/fursonek/smooth)** · tác giả fursonek · GPL-3.0 · 🟡 Tùy nhu cầu
 
-Đây là app Windows, không phải skill. Nó thay taskbar, Start và Alt+Tab của Windows 11, viết bằng Rust. Đánh giá này xem bản **v0.6.0** (26/12/2026): đọc README, lướt vài file mã nguồn và cài thử, **chưa** kiểm tra bảo mật toàn bộ.
+Đây là app Windows, không phải skill. Nó thay taskbar, Start và Alt+Tab của Windows 11, viết bằng Rust. Đánh giá này xem bản **v0.7.1** (29/12/2026): đọc README, ghi chú phát hành, vài phần mã nguồn và dùng thật, **chưa** kiểm tra bảo mật toàn bộ.
 
 <p align="center">
-  <a href="https://github.com/fursonek/smooth"><img src="https://raw.githubusercontent.com/fursonek/smooth/f8599a83c7216d11eca02cb884f4af203839281f/docs/images/dark.jpg" width="49%" alt="smooth giao diện tối: cài đặt nhanh, bảng chính và Start nằm trên thanh taskbar mới"></a>
-  <a href="https://github.com/fursonek/smooth"><img src="https://raw.githubusercontent.com/fursonek/smooth/f8599a83c7216d11eca02cb884f4af203839281f/docs/images/light.jpg" width="49%" alt="smooth giao diện sáng: thời tiết, bảng chính và Start"></a>
+  <a href="https://github.com/fursonek/smooth"><img src="https://raw.githubusercontent.com/fursonek/smooth/0b93af734ee2cc3ff02f89d10e24eb874bd22107/docs/images/dark.jpg" width="49%" alt="smooth giao diện tối: cài đặt nhanh, bảng chính và Start nằm trên thanh taskbar mới"></a>
+  <a href="https://github.com/fursonek/smooth"><img src="https://raw.githubusercontent.com/fursonek/smooth/0b93af734ee2cc3ff02f89d10e24eb874bd22107/docs/images/light.jpg" width="49%" alt="smooth giao diện sáng: thời tiết, bảng chính và Start"></a>
 </p>
-
-*smooth, giao diện tối và sáng. Ảnh: [fursonek/smooth](https://github.com/fursonek/smooth).*
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/fursonek/smooth/f8599a83c7216d11eca02cb884f4af203839281f/docs/images/clipboard.jpg" width="75%" alt="smooth: danh sách những gì đã copy và ảnh chụp màn hình vừa tạo">
+  <img src="https://raw.githubusercontent.com/fursonek/smooth/0b93af734ee2cc3ff02f89d10e24eb874bd22107/docs/images/clipboard.jpg" width="75%" alt="smooth: danh sách những gì đã copy và ảnh chụp màn hình vừa tạo">
 </p>
 
-*Lịch sử copy và ảnh chụp màn hình. Ảnh: [fursonek/smooth](https://github.com/fursonek/smooth).*
+*Giao diện tối, giao diện sáng và lịch sử copy. Ảnh: [fursonek/smooth](https://github.com/fursonek/smooth).*
+
+**Có gì mới từ 0.6.0 lên 0.7.1:**
+
+- Lịch sử copy được mã hóa trên ổ đĩa, và bỏ qua đoạn trông giống API key. Đây là lý do chính nên cập nhật.
+- Lịch thứ hai, có âm lịch Việt Nam (mặc định tắt, bật ở **Settings → General**). Start có thư mục ứng dụng.
+- Phần trăm pin, pin thiết bị Bluetooth, số thông báo trên icon, thanh dọc ở cạnh màn hình.
+- Có bản cho máy ARM. Bản 0.7.1 sửa lỗi thông báo đến chậm của 0.7.0.
 
 | Điểm tốt | Điểm cần cân nhắc |
 |---|---|
 | Một file khoảng 4 MB, không cần quyền admin | Dự án mới ra đời ngày 24/12/2026 |
-| Có tiếng Việt từ v0.6.0 | File chưa có chữ ký số, Windows có thể cảnh báo |
+| Có tiếng Việt | File chưa có chữ ký số, Windows có thể cảnh báo |
 | Có tiến trình canh để trả lại taskbar khi app lỗi | Nhiều người báo Defender chặn v0.4.1 và v0.5.0 vì nghi trojan. Tác giả nói là báo nhầm |
 | README ghi không thu thập dữ liệu | Nghe phím bấm, đọc clipboard và thông báo |
-| v0.6.0 có bằng chứng build từ mã nguồn công khai | Chưa thử với bộ gõ như Unikey. Cài xong tự bật cùng Windows |
+| Có bằng chứng build từ mã nguồn công khai | Chưa thử kỹ với bộ gõ như Unikey. Cài xong tự bật cùng Windows |
 
-**Hợp với:** người dùng Windows 11 x64 thích giao diện đẹp và chấp nhận app còn mới. **Không nên** cài lên máy công ty khi chưa hỏi bộ phận IT.
+> [!WARNING]
+> **"Smooth Pro" không phải bản nâng cấp chính thức.** Đó là các bản do người khác sửa lại từ mã nguồn mở của smooth, tác giả gốc không phát hành bản Pro nào. Bản [100dayvibecoding/smooth-pro](https://github.com/100dayvibecoding/smooth-pro) 1.1.0 (29/12/2026) có thêm bộ cài MSI và nhiều tùy chỉnh, nhưng khi đối chiếu mã nguồn thì chưa thấy phần mã hóa lịch sử copy và lọc API key của 0.7.
+
+**Hợp với:** người dùng Windows 11 thích giao diện đẹp và chấp nhận app còn mới. **Không nên** cài lên máy công ty khi chưa hỏi bộ phận IT.
 
 Cách tải an toàn, cần [GitHub CLI](https://cli.github.com):
 
 ```powershell
-gh release download v0.6.0 --repo fursonek/smooth --pattern smooth.exe --dir "$HOME\Downloads\smooth"
+gh release download v0.7.1 --repo fursonek/smooth --pattern smooth.exe --dir "$HOME\Downloads\smooth"
 gh attestation verify "$HOME\Downloads\smooth\smooth.exe" --repo fursonek/smooth
 & "$HOME\Downloads\smooth\smooth.exe" --try
 ```
 
-Dòng 2 phải báo thành công mới chạy dòng 3. `--try` chạy cạnh taskbar cũ, chưa cài gì. Ưng thì chạy lại với `--install`, gỡ bằng `--uninstall`. Nếu Defender chặn thì dừng, đừng thêm ngoại lệ.
+Dòng 2 phải báo thành công mới chạy dòng 3. `--try` chạy cạnh taskbar cũ, chưa cài gì. Ưng thì chạy lại với `--install`, gỡ bằng `--uninstall`. Nếu Defender chặn thì dừng, đừng thêm ngoại lệ. Đã cài bản cũ thì bấm **Update now** ngay trong app.
+
+## argus
+
+**[Ray-lea/Argus](https://github.com/Ray-lea/Argus)** · tác giả Ray-lea · AGPL-3.0 · 🟡 Tùy nhu cầu
+
+Đây là app Windows, không phải skill. Nó làm việc của Task Manager nhưng nhanh và chi tiết hơn, viết bằng Rust. Đánh giá này xem bản **v0.10.1** (29/12/2026): đọc tài liệu, kiểm file tải về và chạy thử bản không cần cài bằng quyền thường, **chưa** kiểm tra bảo mật toàn bộ.
+
+<p align="center">
+  <a href="https://github.com/Ray-lea/Argus"><img src="https://raw.githubusercontent.com/Ray-lea/Argus/f5dcdf717a2207e322218ed03a403c9b4dbb54e8/docs/images/screenshot-en-dark.png" width="100%" alt="Argus, trang Processes: biểu đồ CPU, RAM, ổ đĩa, mạng, GPU ở trên và danh sách app kèm mức dùng tài nguyên ở dưới"></a>
+</p>
+
+*Trang chính: app nào đang dùng bao nhiêu CPU, RAM, ổ đĩa, mạng và GPU.*
+
+<p align="center">
+  <a href="https://github.com/Ray-lea/Argus"><img src="https://raw.githubusercontent.com/Ray-lea/Argus/f5dcdf717a2207e322218ed03a403c9b4dbb54e8/docs/images/guide/history-en-dark.png" width="49%" alt="Argus, trang History: biểu đồ CPU theo thời gian và danh sách tiến trình bận nhất"></a>
+  <a href="https://github.com/Ray-lea/Argus"><img src="https://raw.githubusercontent.com/Ray-lea/Argus/f5dcdf717a2207e322218ed03a403c9b4dbb54e8/docs/images/guide/connections-en-dark.png" width="49%" alt="Argus, trang Connections: app nào đang dùng cổng nào"></a>
+</p>
+
+*Trái: xem lại lúc máy chậm thì app nào ngốn tài nguyên. Phải: app nào đang chiếm cổng nào. Ảnh: [Ray-lea/Argus](https://github.com/Ray-lea/Argus).*
+
+| Điểm tốt | Điểm cần cân nhắc |
+|---|---|
+| Lưu lịch sử 30 ngày, bấm vào biểu đồ để xem app bận nhất lúc đó | Chưa có tiếng Việt |
+| Tìm nhanh app đang giữ một file hoặc chiếm một cổng | Chạy thử tốn khoảng 160 MB RAM, CPU khoảng 0,1% |
+| Cho AI đọc số liệu máy qua MCP: chỉ đọc, mặc định tắt | ESET từng báo độc bản 0.10.0. Tác giả nói là báo nhầm |
+| Chính sách riêng tư ghi không thu thập dữ liệu sử dụng | Bản 0.5.0 từng gây màn hình xanh trên máy dùng driver Intel RST VMD ([Ray-lea/Argus#133](https://github.com/Ray-lea/Argus/issues/133)) |
+| Có bản một file, không cần cài | File có chữ ký hợp lệ của JadeNet Technology Ltd, nhưng README chưa giải thích công ty này là ai |
+
+**Đừng bật khi chưa cần:** cảm biến kernel (cài thêm driver PawnIO, gỡ Argus thì driver vẫn còn), dịch vụ đặc quyền, và thay Task Manager.
+
+**Hợp với:** người hay chạy nhiều dịch vụ như Docker, database, LLM local và cần biết cái gì chiếm cổng hay ngốn RAM. Chỉ thỉnh thoảng mới cần thì Task Manager có sẵn là đủ. Máy công ty thì hỏi bộ phận IT trước.
+
+Cách tải an toàn, cần [GitHub CLI](https://cli.github.com):
+
+```powershell
+gh release download v0.10.1 --repo Ray-lea/Argus --pattern Argus_0.10.1_x64.exe --pattern SHA256SUMS.txt --dir "$HOME\Downloads\argus"
+(Get-FileHash "$HOME\Downloads\argus\Argus_0.10.1_x64.exe").Hash
+Select-String "_x64.exe" "$HOME\Downloads\argus\SHA256SUMS.txt"
+```
+
+Mã ở dòng 2 phải trùng mã ở dòng 3 (không phân biệt hoa thường) thì mới mở file. Khi muốn gỡ, vào **Settings → Permissions**, bấm **Clean up system components** trước rồi mới xóa file. Trong mục issue của repo từng có kẻ đăng lệnh chứa virus, đừng chạy lệnh nào người lạ để lại ở đó.
 
 ## Chưa biết chọn gì?
 

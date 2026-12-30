@@ -307,23 +307,30 @@ Cài theo hướng dẫn của từng tác giả:
 | [file-organizer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer) | Dọn dẹp, sắp xếp file | **ComposioHQ** | 🟡 |
 | [prompt-engineering](https://github.com/NeoLabHQ/context-engineering-kit) | Viết prompt, command, skill | **NeoLabHQ** | 🟡 |
 
-### 🖥️ Giao diện đẹp cho máy
+### 🖥️ App hữu ích cho máy Windows
 
 Đây là app cho máy tính, **không phải skill**. Repo này chỉ dẫn link, không chứa file cài:
 
 | App | Dùng để | Tác giả | License | Nên tải? |
 |---|---|---|---|---|
 | [smooth](https://github.com/fursonek/smooth) | Thay taskbar, Start và Alt+Tab của Windows 11 bằng giao diện mượt, đẹp hơn | **fursonek** | GPL-3.0 | [🟡](DANH-GIA.md#smooth) |
+| [argus](https://github.com/Ray-lea/Argus) | Thay Task Manager: xem lại lúc máy chậm, tìm app chiếm cổng hoặc giữ file | **Ray-lea** | AGPL-3.0 | [🟡](DANH-GIA.md#argus) |
 
 <p align="center">
-  <a href="https://github.com/fursonek/smooth"><img src="https://raw.githubusercontent.com/fursonek/smooth/f8599a83c7216d11eca02cb884f4af203839281f/docs/images/dark.jpg" width="49%" alt="smooth giao diện tối: cài đặt nhanh, bảng chính và Start nằm trên thanh taskbar mới"></a>
-  <a href="https://github.com/fursonek/smooth"><img src="https://raw.githubusercontent.com/fursonek/smooth/f8599a83c7216d11eca02cb884f4af203839281f/docs/images/light.jpg" width="49%" alt="smooth giao diện sáng: thời tiết, bảng chính và Start"></a>
+  <a href="DANH-GIA.md#smooth"><img src="https://raw.githubusercontent.com/fursonek/smooth/0b93af734ee2cc3ff02f89d10e24eb874bd22107/docs/images/dark.jpg" width="49%" alt="smooth giao diện tối: cài đặt nhanh, bảng chính và Start nằm trên thanh taskbar mới"></a>
+  <a href="DANH-GIA.md#smooth"><img src="https://raw.githubusercontent.com/fursonek/smooth/0b93af734ee2cc3ff02f89d10e24eb874bd22107/docs/images/light.jpg" width="49%" alt="smooth giao diện sáng: thời tiết, bảng chính và Start"></a>
 </p>
 
 *smooth, giao diện tối và sáng. Ảnh: [fursonek/smooth](https://github.com/fursonek/smooth).*
 
+<p align="center">
+  <a href="DANH-GIA.md#argus"><img src="https://raw.githubusercontent.com/Ray-lea/Argus/f5dcdf717a2207e322218ed03a403c9b4dbb54e8/docs/images/screenshot-en-dark.png" width="85%" alt="Argus: biểu đồ CPU, RAM, ổ đĩa, mạng, GPU và danh sách app kèm mức dùng tài nguyên"></a>
+</p>
+
+*Argus 0.10, trang chính. Ảnh: [Ray-lea/Argus](https://github.com/Ray-lea/Argus).*
+
 > [!WARNING]
-> `smooth` còn rất mới, file chưa có chữ ký số và từng bị Microsoft Defender báo trojan ở bản cũ. Hãy đọc [đánh giá và cách tải an toàn](DANH-GIA.md#smooth) trước.
+> Cả hai app đều can thiệp sâu vào Windows và từng bị phần mềm diệt virus cảnh báo ở vài bản. `smooth` chưa có chữ ký số, và "Smooth Pro" không phải bản của tác giả gốc. Hãy đọc đánh giá và cách tải an toàn của [smooth](DANH-GIA.md#smooth) và [argus](DANH-GIA.md#argus) trước.
 
 ## 🤝 Góp ý và gửi skill hay
 
