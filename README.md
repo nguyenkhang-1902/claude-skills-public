@@ -317,11 +317,10 @@ Cài theo hướng dẫn của từng tác giả:
 | [argus](https://github.com/Ray-lea/Argus) | Thay Task Manager: xem lại lúc máy chậm, tìm app chiếm cổng hoặc giữ file | **Ray-lea** | AGPL-3.0 | [🟡](DANH-GIA.md#argus) |
 
 <p align="center">
-  <a href="DANH-GIA.md#smooth"><img src="https://raw.githubusercontent.com/fursonek/smooth/0b93af734ee2cc3ff02f89d10e24eb874bd22107/docs/images/dark.jpg" width="49%" alt="smooth giao diện tối: cài đặt nhanh, bảng chính và Start nằm trên thanh taskbar mới"></a>
-  <a href="DANH-GIA.md#smooth"><img src="https://raw.githubusercontent.com/fursonek/smooth/0b93af734ee2cc3ff02f89d10e24eb874bd22107/docs/images/light.jpg" width="49%" alt="smooth giao diện sáng: thời tiết, bảng chính và Start"></a>
+  <a href="DANH-GIA.md#smooth"><img src="assets/smooth-0.7.1-vi.webp" width="100%" alt="smooth 0.7.1 bằng tiếng Việt: lịch có ngày âm bên dưới ngày dương, Start có thư mục ứng dụng, bảng thời tiết và thanh taskbar mới"></a>
 </p>
 
-*smooth, giao diện tối và sáng. Ảnh: [fursonek/smooth](https://github.com/fursonek/smooth).*
+*Bản 0.7.1 bằng tiếng Việt: lịch kèm âm lịch, Start có thư mục, thời tiết và thanh taskbar. Ảnh ghép từ lệnh `--render` có sẵn trong app, dùng dữ liệu mẫu của tác giả. Giao diện: [fursonek/smooth](https://github.com/fursonek/smooth).*
 
 <p align="center">
   <a href="DANH-GIA.md#argus"><img src="https://raw.githubusercontent.com/Ray-lea/Argus/f5dcdf717a2207e322218ed03a403c9b4dbb54e8/docs/images/screenshot-en-dark.png" width="85%" alt="Argus: biểu đồ CPU, RAM, ổ đĩa, mạng, GPU và danh sách app kèm mức dùng tài nguyên"></a>

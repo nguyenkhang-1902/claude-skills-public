@@ -56,6 +56,10 @@ Không có file nào của các plugin này nằm trong repo.
 | [`caveman`](https://github.com/JuliusBrussee/caveman) | Chế độ trả lời cực ngắn, tự bật sau khi cài | **Julius Brussee** | Apache-2.0 | [⏸️ Chưa cần](DANH-GIA.md#caveman) |
 | [`pict-test-designer`](https://github.com/omkamal/pypict-claude-skill) | Thiết kế test case theo cặp (pairwise) | **omkamal** | MIT | [🟡 Tùy nhu cầu](DANH-GIA.md#pict-test-designer) |
 
+## Ảnh nằm trong repo
+
+`assets/smooth-0.7.1-vi.webp` là giao diện của app [smooth](https://github.com/fursonek/smooth), tác giả **fursonek**, GPL-3.0. Nguyễn Khang ghép ảnh từ lệnh `--render` có sẵn trong app. Các ảnh khác được dẫn link thẳng từ repo của tác giả.
+
 ## License của các nguồn
 
 | Nguồn | Tác giả | Dùng trong |

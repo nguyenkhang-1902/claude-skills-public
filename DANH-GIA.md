@@ -288,6 +288,12 @@ Phần này là nhận xét sau khi đọc, chưa chạy thử từng hook hay t
 Đây là app Windows, không phải skill. Nó thay taskbar, Start và Alt+Tab của Windows 11, viết bằng Rust. Đánh giá này xem bản **v0.7.1** (29/12/2026): đọc README, ghi chú phát hành, vài phần mã nguồn và dùng thật, **chưa** kiểm tra bảo mật toàn bộ.
 
 <p align="center">
+  <img src="assets/smooth-0.7.1-vi.webp" width="100%" alt="smooth 0.7.1 bằng tiếng Việt: lịch có ngày âm bên dưới ngày dương, Start có thư mục ứng dụng, bảng thời tiết và thanh taskbar mới">
+</p>
+
+*Bản 0.7.1 bằng tiếng Việt: lịch kèm âm lịch, Start có thư mục, thời tiết và thanh taskbar. Ảnh ghép từ lệnh `--render` có sẵn trong app, dùng dữ liệu mẫu của tác giả. Giao diện: [fursonek/smooth](https://github.com/fursonek/smooth).*
+
+<p align="center">
   <a href="https://github.com/fursonek/smooth"><img src="https://raw.githubusercontent.com/fursonek/smooth/0b93af734ee2cc3ff02f89d10e24eb874bd22107/docs/images/dark.jpg" width="49%" alt="smooth giao diện tối: cài đặt nhanh, bảng chính và Start nằm trên thanh taskbar mới"></a>
   <a href="https://github.com/fursonek/smooth"><img src="https://raw.githubusercontent.com/fursonek/smooth/0b93af734ee2cc3ff02f89d10e24eb874bd22107/docs/images/light.jpg" width="49%" alt="smooth giao diện sáng: thời tiết, bảng chính và Start"></a>
 </p>
