@@ -27,7 +27,7 @@ metadata:
 
 ## Bước 4 — Commit & Push
 → Mất công mới tìm ra nguyên nhân → **`nk-memory`** (Phần 3) để ghi 1 dòng bài học.
-→ **`git-sync-helper`**: commit (`fix: ...` — Conventional Commits) → rebase → **hỏi trước khi push**.
+→ **`git-sync-helper`**: commit (`fix: ...` — Conventional Commits) → rebase → **test trên bản gộp và soát chéo** theo `nk-review-ship` Bước 6–8 → **hỏi trước khi push**.
 
 ## Tóm tắt chuỗi
-`systematic-debugging → test-driven-development → /code-review → git-sync-helper`
+`systematic-debugging → test-driven-development → /code-review → commit → test bản gộp + soát chéo → push`

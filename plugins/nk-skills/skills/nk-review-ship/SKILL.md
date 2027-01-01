@@ -1,6 +1,6 @@
 ---
 name: nk-review-ship
-description: "Orchestrator \"gọi 1 lần\" cho SOÁT + PHÁT HÀNH — tự điều phối: review 2 trục riêng biệt (code-review cho đúng-sai, simplify cho gọn-đẹp) → rà bảo mật → soát sẵn sàng production → commit + rebase + push an toàn (không force). Dùng khi đã code xong và muốn soát kỹ rồi đưa lên/phát hành theo đúng kỷ luật, hoặc khi hỏi \"đưa lên prod được chưa\", \"lên thật thì hỏng gì\"."
+description: "Orchestrator \"gọi 1 lần\" cho SOÁT + PHÁT HÀNH — tự điều phối: review 2 trục riêng biệt (code-review cho đúng-sai, simplify cho gọn-đẹp) → rà bảo mật → soát sẵn sàng production → commit → test trên bản gộp ở môi trường riêng → soát chéo nhiều model → push an toàn (không force). Dùng khi đã code xong và muốn soát kỹ rồi đưa lên/phát hành theo đúng kỷ luật, hoặc khi hỏi \"đưa lên prod được chưa\", \"lên thật thì hỏng gì\"."
 metadata:
   author: "Nguyễn Khang"
 ---
@@ -37,10 +37,35 @@ Kết luận một câu: **lên được / lên nhóm nhỏ trước / chưa đ�
 
 > Chắt lọc từ `production-audit` của [Affaan Mustafa, ECC](https://github.com/affaan-m/ECC), MIT. Bản gốc: [production-audit](https://github.com/affaan-m/ECC/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/production-audit/SKILL.md).
 
-## Bước 5 — Commit & Push an toàn
-→ **`git-sync-helper`**: quét secret → commit → **rebase trước** → push thường (**không force**) → **hỏi trước khi push**.
+## Bước 5 — Commit ở máy
+→ **`git-sync-helper`**: quét secret → commit → `git fetch origin` → cập nhật theo nhánh chính: nhánh **chưa đẩy** thì `git rebase origin/<nhánh chính>`, **đã đẩy** thì `git merge origin/<nhánh chính>` (rebase sẽ phải đẩy ép). **Dừng trước bước push.**
+
+## Bước 6 — Test trên bản gộp (cổng chặn đẩy)
+→ Tạo worktree tạm (`git worktree add --detach`) từ nhánh chính mới nhất, gộp nhánh này vào (`git -c rerere.enabled=false merge`), chép sang container dùng một lần không có mạng rồi chạy trọn bộ test. Xung đột về logic thì dừng và hỏi. Báo kèm mã commit đã test.
+
+**Chưa xanh ở bước này thì chưa được đề nghị đẩy.** Phần nào chưa test được thì nói thẳng với người dùng.
+
+## Bước 7 — Soát chéo nhiều model
+Chỉ làm khi Bước 6 đã xanh và thay đổi có code. Mỗi model có điểm mù riêng, nên phải có ít nhất một model khác với model đã viết code; lượt trùng model viết chỉ để tham khảo.
+
+1. Ghi diff ra file tạm: `git diff origin/<nhánh chính>...HEAD > <thư mục tạm>/soat.diff`.
+   **Codex gửi nội dung ra OpenAI.** Xem diff có gì thuộc về công ty không (code, quy trình, đường dẫn nội bộ), kể cả khi repo là của cá nhân. Ghi file riêng `soat-codex.diff`, bỏ phần đó ra (`-- . ':(exclude)<thư mục>'`); tách không được thì bỏ hẳn Codex. Chỉ gửi khi người dùng xác nhận công ty đã đồng ý.
+2. Gửi **song song**, mỗi bên không thấy kết quả của bên kia:
+
+| Người soát | Cách gọi |
+|---|---|
+| Opus | Subagent chỉ đọc (Read, Grep, Glob), đặt `model: opus`, giao đường dẫn diff và repo |
+| Sonnet | Subagent như trên, đặt `model: sonnet` |
+| Codex (gói miễn phí) | Git Bash, đứng ở một thư mục trống: `codex exec -s read-only --skip-git-repo-check "Review the diff on stdin. Do not run commands. List bugs as file:line - problem." < "/duong-dan-day-du/soat-codex.diff"` |
+
+3. **Codex hết lượt hoặc lỗi** → đi tiếp với Opus và Sonnet, ghi "Codex: không chạy, vì …".
+4. Gộp phát hiện: bỏ trùng, xếp mức nặng; ghi model thật đã chạy của từng bên. **Kiểm chứng từng lỗi** (tái hiện hoặc chỉ ra đường chạy) rồi mới sửa; nhiều model cùng nói vẫn phải kiểm.
+5. Có sửa → **commit (Bước 5)** rồi làm lại Bước 6 và ghi diff mới; chưa commit thì test và soát vẫn nhìn code cũ. **Dừng khi hết lỗi nặng, tối đa 3 vòng.** Hết 3 vòng vẫn còn lỗi nặng → báo người dùng, không đẩy.
+
+## Bước 8 — Đẩy
+`git fetch` lại. `git status` còn thay đổi của việc này chưa commit, nhánh chính hoặc nhánh này có commit mới so với lúc test → về Bước 5. Còn nguyên → báo kết quả test và soát chéo, **hỏi trước khi push**, rồi push thường (**không force**).
 
 ## Tóm tắt chuỗi
-`/code-review → /simplify → rà bảo mật → soát production → git-sync-helper`
+`/code-review → /simplify → rà bảo mật → soát production → commit → test trên bản gộp → soát chéo → hỏi → push`
 
-> Nếu `/simplify` sửa code → chạy lại test trước khi push.
+> Ý tưởng vòng soát chéo lấy từ một sơ đồ có logo "Tài Heo"; số vòng tối đa và bước kiểm chứng theo sơ đồ đó.

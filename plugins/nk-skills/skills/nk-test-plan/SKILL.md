@@ -37,6 +37,22 @@ Luật chỉ thấy trong code hoặc commit → vẫn ghi, đánh dấu **"chư
 
 Chọn loại rẻ nhất bắt được lỗi. Đừng dùng test trình duyệt cho thứ unit test bắt được.
 
+### Soát đủ 7 tầng
+
+Dùng khi tính năng sắp lên cho người dùng thật. Mỗi tầng ghi: **làm** (ca nào) hoặc **bỏ** (vì sao).
+
+| Tầng | Áp dụng khi | Tối thiểu phải có |
+|---|---|---|
+| 1. Từng phần | Luôn luôn | Unit test phần vừa sửa |
+| 2. Tích hợp | Từ hai phần nói chuyện với nhau | Gọi thật qua API tới CSDL tạm |
+| 3. Luồng nghiệp vụ | Có người dùng thao tác | Luồng chính và một luồng lỗi, từ đầu tới cuối |
+| 4. Hiệu năng | Đặc tả có ngưỡng, hoặc đụng truy vấn, vòng lặp, dữ liệu lớn | Đo trước và sau trên cùng dữ liệu. Chưa có ngưỡng → hỏi |
+| 5. Bảo mật | Có đăng nhập, dữ liệu cá nhân, tiền, upload, LLM | `nk-security` |
+| 6. Trình duyệt thật | Có giao diện | `playwright-cli`: console không có lỗi, không request hỏng ngoài dự kiến, ảnh chụp ở máy tính và điện thoại |
+| 7. Dữ liệu và khôi phục | Có CSDL, migration, job chạy nền | Chạy migration trên bản sao, khôi phục thử một backup, ngắt giữa chừng rồi chạy lại |
+
+> Ý 7 tầng lấy từ một bảng hướng dẫn trên mạng, chưa rõ tác giả. Cột "áp dụng khi" và "tối thiểu" tự viết.
+
 Các link ở cột bên là bản gốc, có phần viết cho Next.js. Khác với skill này thì theo skill này.
 
 ## Bước 4 — Lỗi AI hay mắc
@@ -80,3 +96,12 @@ Sau đó:
 - Ca chỉ thiếu test → viết test theo bảng này rồi chạy.
 
 Ghi rõ phần nào **không** test và vì sao.
+
+### Báo cáo lỗi sau mỗi vòng
+
+Ghi vào một file `.md` mỗi vòng, để vòng sau đọc lại mà sửa. Dừng khi hết lỗi nặng, tối đa 3 vòng; vẫn còn thì báo người dùng.
+
+| Mã | Mức | Cách tái hiện | Mong đợi | Thực tế | Bằng chứng | Trạng thái |
+|---|---|---|---|---|---|---|
+
+Trạng thái: mới · đã sửa, chờ test lại · đã test lại xanh · không sửa (lý do).

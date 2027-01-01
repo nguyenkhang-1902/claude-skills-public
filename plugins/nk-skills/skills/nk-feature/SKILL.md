@@ -38,7 +38,7 @@ Làm lần lượt từng task theo plan, không nhảy cóc. Ưu tiên đơn v�
 > Gọn-đẹp (Bước 4) và đúng-sai (Bước 6) là **2 lượt riêng** — đừng gộp, dễ bỏ sót (bài học từ askmatt). Nếu review bắt buộc sửa code đáng kể → chạy lại Bước 5.
 
 ## Bước 7 — Commit & Push
-→ Gọi **`git-sync-helper`**: quét secret → commit (Conventional Commits, tiếng Anh) → rebase → **hỏi trước khi push** (ranh giới an toàn: không tự push).
+→ Gọi **`git-sync-helper`**: quét secret → commit (Conventional Commits, tiếng Anh) → rebase → **test trên bản gộp và soát chéo** theo `nk-review-ship` Bước 6–8 → **hỏi trước khi push** (ranh giới an toàn: không tự push).
 
 ## Tóm tắt chuỗi
-`nk-think → spec → build → /simplify → test → /code-review → git-sync-helper`
+`nk-think → spec → build → /simplify → test → /code-review → commit → test bản gộp + soát chéo → push`

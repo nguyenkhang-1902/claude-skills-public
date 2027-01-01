@@ -43,7 +43,9 @@ git pull --rebase origin <branch>    # 5. LUÔN rebase lại trước khi push (
 git push origin <branch>             # 6. push thường, KHÔNG --force
 ```
 
-- Nếu push bị `rejected (fetch first)`: **không** dùng `--force`. Chạy lại `git pull --rebase origin <branch>`, giải quyết conflict nếu có, rồi push lại.
+- Nhánh đã merge nhánh chính vào → lệnh 5 dùng `git pull --rebase=merges origin <branch>`, để không chép lại commit của nhánh chính.
+- **Thay đổi có code** → trước lệnh 5, làm `nk-review-ship` Bước 6–7 (test trên bản gộp, soát chéo) nếu chưa làm. Lệnh 5 kéo về commit mới → test lại rồi mới push.
+- Nếu push bị `rejected (fetch first)`: **không** dùng `--force`. Chạy lại `git pull --rebase origin <branch>`, giải quyết conflict nếu có, test lại nếu thay đổi có code, rồi push lại.
 - Nếu repo có quy ước "báo người kia trước khi push lên nhánh chính/prod" — nhắc người dùng gửi tin nhắn báo trước khi push, đặc biệt nếu diff đụng file cấu hình chung.
 
 ## Commit message convention (mặc định, dùng nếu dự án chưa có convention riêng)
